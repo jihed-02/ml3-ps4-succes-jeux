@@ -1,0 +1,27 @@
+game_id,Game,Year,Genre,Publisher_raw,Global,Success,proba,pred,type,écart
+82,Rocket League,2016,Sports,505 Games,2.02,1,0.07241950258910022,0,faux négatif,0.9275804974108998
+216,One Piece: Pirate Warriors 3,2015,Action,Namco Bandai Games,0.52,1,0.07780224899280253,0,faux négatif,0.9221977510071975
+158,Disney Infinity 3.0,2015,Action,Disney Interactive Studios,0.85,1,0.09110071483356895,0,faux négatif,0.908899285166431
+188,Yakuza Zero: The Place of Oath,2015,Adventure,Sega,0.65,1,0.10962889577264226,0,faux négatif,0.8903711042273578
+70,No Man's Sky,2016,Action-Adventure,Hello Games,2.26,1,0.12055910012066777,0,faux négatif,0.8794408998793323
+213,Project CARS 2,2017,Racing,Namco Bandai Games,0.55,1,0.12861362537645346,0,faux négatif,0.8713863746235465
+291,NBA Live 14,2013,Sports,EA Sports,0.27,0,0.8369552229353249,1,faux positif,0.8369552229353249
+282,Cars 3: Driven to Win,2017,Racing,Warner Bros. Interactive Entertainment,0.29,0,0.8237485629738179,1,faux positif,0.8237485629738179
+180,Dark Souls II,2015,Role-Playing,Namco Bandai Games,0.69,1,0.18929014117148832,0,faux négatif,0.8107098588285117
+164,Assassin's Creed The Ezio Collection,2016,Action,Ubisoft,0.79,1,0.19657968653549915,0,faux négatif,0.8034203134645008
+189,One Piece: Burning Blood,2016,Fighting,Namco Bandai Games,0.65,1,0.20087309519701732,0,faux négatif,0.7991269048029827
+601,Infamous: First Light,2014,Action,Sony Computer Entertainment,0.03,0,0.7918513051064252,1,faux positif,0.7918513051064252
+172,Disney Infinity 2.0: Marvel Super Heroes,2014,Action-Adventure,Disney Interactive Studios,0.75,1,0.22230432576121278,0,faux négatif,0.7776956742387873
+267,Murdered: Soul Suspect,2014,Action-Adventure,Square Enix,0.33,0,0.6875098061824532,1,faux positif,0.6875098061824532
+181,Yakuza 6,2016,Adventure,Sega,0.69,1,0.31419879515053706,0,faux négatif,0.6858012048494629
+107,South Park: The Fractured But Whole,2017,Role-Playing,Ubisoft,1.43,1,0.3219030398167479,0,faux négatif,0.678096960183252
+18,Horizon: Zero Dawn,2017,Action,Sony Interactive Entertainment,5.82,1,0.3670225329686415,0,faux négatif,0.6329774670313585
+1004,Bloodborne: Complete Edition,2015,Role-Playing,Sony Computer Entertainment,0.0,0,0.6218484999723201,1,faux positif,0.6218484999723201
+193,World of Final Fantasy,2016,Role-Playing,Square Enix,0.62,1,0.3871030311778163,0,faux négatif,0.6128969688221837
+6,Uncharted (PS4),2016,Action,Sony Interactive Entertainment,10.33,1,0.3904055483002068,0,faux négatif,0.6095944516997932
+311,The Elder Scrolls Online: Morrowind,2017,MMO,Bethesda Softworks,0.24,0,0.598249185396195,1,faux positif,0.598249185396195
+714,Quantic Dream Collection,2015,Action,Sony Computer Entertainment,0.0,0,0.5843156174960286,1,faux positif,0.5843156174960286
+221,Farpoint,2017,Shooter,Sony Interactive Entertainment,0.48,0,0.5617835404756927,1,faux positif,0.5617835404756927
+318,Transformer: Rise of the Dark Spark,2014,Shooter,Activision,0.23,0,0.5303988075344258,1,faux positif,0.5303988075344258
+233,Skylanders: SuperChargers,2015,Action-Adventure,Activision,0.45,0,0.5095351611174743,1,faux positif,0.5095351611174743
+462,Duke Nukem 3D: 20th Anniversary World Tour,2016,Shooter,Gearbox Software,0.09,0,0.4006452102456249,1,faux positif,0.4006452102456249

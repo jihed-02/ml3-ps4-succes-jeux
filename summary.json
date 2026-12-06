@@ -1,0 +1,147 @@
+{
+  "seed": 42,
+  "success_threshold_millions": 0.5,
+  "n_raw": 1034,
+  "n_clean": 824,
+  "n_dev": 659,
+  "n_test": 165,
+  "prevalence_dev": 0.26707132018209406,
+  "prevalence_test": 0.26666666666666666,
+  "best_model": "Gradient Boosting",
+  "best_params": "{'clf__learning_rate': np.float64(0.10113389297817887), 'clf__max_depth': 1, 'clf__min_samples_leaf': 7, 'clf__n_estimators': 323, 'clf__subsample': np.float64(0.9795542149013333)}",
+  "cv_ap_best": 0.7331215292557386,
+  "threshold": 0.4,
+  "oof_f1": 0.6904109589041096,
+  "ap_group_cv": 0.6929731543223511,
+  "ap_random_cv": 0.7331215292557386,
+  "final_prep": "{'publisher_col': 'Publisher_raw', 'name_feats': True, 'catalogue': False}",
+  "test_metrics": {
+    "AP": 0.7262042509550033,
+    "AUC": 0.8817618332081142,
+    "Précision (succès)": 0.725,
+    "Rappel (succès)": 0.6590909090909091,
+    "F1 (succès)": 0.6904761904761905,
+    "Précision (non-succès)": 0.88,
+    "Rappel (non-succès)": 0.9090909090909091,
+    "F1 (non-succès)": 0.8943089430894309,
+    "Macro-F1": 0.7923925667828107,
+    "Balanced accuracy": 0.7840909090909091,
+    "Brier": 0.12446655458365524
+  },
+  "test_baseline": {
+    "AP": 0.26666666666666666,
+    "AUC": 0.5,
+    "Précision (succès)": 0.0,
+    "Rappel (succès)": 0.0,
+    "F1 (succès)": 0.0,
+    "Précision (non-succès)": 0.7333333333333333,
+    "Rappel (non-succès)": 1.0,
+    "F1 (non-succès)": 0.8461538461538461,
+    "Macro-F1": 0.4230769230769231,
+    "Balanced accuracy": 0.5,
+    "Brier": 0.1955557193000231
+  },
+  "test_ci": {
+    "AP": [
+      0.604682224012488,
+      0.846298658306243
+    ],
+    "AUC": [
+      0.8253326450307829,
+      0.9307681768359517
+    ],
+    "F1 (succès)": [
+      0.5762479684234967,
+      0.7912087912087912
+    ],
+    "Macro-F1": [
+      0.7221519744262002,
+      0.8585405214584698
+    ],
+    "Balanced accuracy": [
+      0.7127404410039877,
+      0.8586691086691087
+    ]
+  },
+  "confusion": [
+    [
+      110,
+      11
+    ],
+    [
+      15,
+      29
+    ]
+  ],
+  "confusion_baseline": [
+    [
+      121,
+      0
+    ],
+    [
+      44,
+      0
+    ]
+  ],
+  "shap_kind": "TreeExplainer, probabilité du succès",
+  "rho_halves": 0.9999999999999999,
+  "rho_perm": 0.9515151515151514,
+  "shap_top": [
+    "Publisher",
+    "Genre",
+    "name_len",
+    "Year",
+    "is_sequel_like"
+  ],
+  "shap_imp": {
+    "Publisher": 0.19356945065725226,
+    "Genre": 0.04555204384415179,
+    "name_len": 0.04444254756905079,
+    "Year": 0.0291805756742898,
+    "is_sequel_like": 0.028134491528978834,
+    "has_subtitle": 0.011345607070735904,
+    "n_words": 0.008646218014496965,
+    "has_roman": 0.00769659948800417,
+    "has_edition_kw": 0.0005561081886368401,
+    "has_digit": 0.0
+  },
+  "shap_recon": {
+    "base": 0.21796224988137652,
+    "sum": 0.45458776607896156,
+    "pred": 0.6725500169433372,
+    "residual": 9.82999015519681e-10,
+    "game": "The Crew"
+  },
+  "cases": {
+    "correct": {
+      "game": "The Crew",
+      "year": 2014,
+      "genre": "Racing",
+      "publisher": "Ubisoft",
+      "global": 1.79,
+      "proba": 0.6725500169433372,
+      "true": 1,
+      "pred": 1
+    },
+    "erreur": {
+      "game": "Rocket League",
+      "year": 2016,
+      "genre": "Sports",
+      "publisher": "505 Games",
+      "global": 2.02,
+      "proba": 0.07241950258910022,
+      "true": 1,
+      "pred": 0
+    },
+    "proche_seuil": {
+      "game": "Kingdom Hearts 1.5 + 2.5 Remix",
+      "year": 2017,
+      "genre": "Role-Playing",
+      "publisher": "Square Enix",
+      "global": 1.75,
+      "proba": 0.4004387037497146,
+      "true": 1,
+      "pred": 1
+    }
+  }
+}

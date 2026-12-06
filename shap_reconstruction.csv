@@ -1,0 +1,6 @@
+Élément,Valeur
+Valeur de référence (E[f(X)] sur l'échantillon de référence),0.21796224988137652
+Somme des contributions (toutes colonnes transformées),0.45458776607896156
+Valeur reconstruite,0.6725500159603381
+Probabilité prédite par le modèle,0.6725500169433372
+Écart résiduel,9.82999015519681e-10

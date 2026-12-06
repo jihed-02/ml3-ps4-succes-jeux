@@ -1,0 +1,15 @@
+,Avant nettoyage,Après nettoyage
+Lignes,1034,824
+Colonnes,10,12
+Year manquante,209,0
+Publisher manquant,209,0
+Game / Genre / Global manquants,0,0
+Doublons sur Game,3,0
+"Valeurs avec espace insécable (Game, Publisher)",11,0
+Modalités d'éditeur,152,139
+Éditeur 'Unknown',12,12
+Genres distincts,17,17
+Année min - max,2013 - 2020,2013 - 2020
+Ventes négatives (toutes colonnes),0,0
+"Lignes où |somme des régions - Global| > 0,02 M",0,0
+Lignes avec Global = 0,322,115

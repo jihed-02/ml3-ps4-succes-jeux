@@ -1,0 +1,5 @@
+regle,description,lignes_ou_valeurs_concernees,lignes_avant,lignes_apres
+R1,"Suppression des espaces insécables parasites (Game: 9, Publisher: 2 valeurs)",11,1034,1034
+R2,Suppression des lignes sans Year ou Publisher (entrées sans suivi de ventes),209,1034,825
+R3,Suppression des doublons de Game (première occurrence conservée),1,825,824
+R4,Harmonisation de 13 variantes d'éditeurs (152 -> 139 modalités),147,824,824

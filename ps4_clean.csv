@@ -1,0 +1,825 @@
+game_id,Game,Year,Genre,Publisher,North America,Europe,Japan,Rest of World,Global,Publisher_raw,Success,name_len,n_words,has_digit,has_roman,has_subtitle,has_edition_kw,is_sequel_like
+0,Grand Theft Auto V,2014,Action,Rockstar Games,6.06,9.71,0.6,3.02,19.39,Rockstar Games,1,18,4,0,1,0,0,1
+1,Call of Duty: Black Ops 3,2015,Shooter,Activision,6.18,6.05,0.41,2.44,15.09,Activision,1,25,6,1,0,1,0,1
+2,Red Dead Redemption 2,2018,Action-Adventure,Rockstar Games,5.26,6.21,0.21,2.26,13.94,Rockstar Games,1,21,4,1,0,0,0,1
+3,Call of Duty: WWII,2017,Shooter,Activision,4.67,6.21,0.4,2.12,13.4,Activision,1,18,4,0,0,1,0,0
+4,FIFA 18,2017,Sports,EA Sports,1.27,8.64,0.15,1.73,11.8,EA Sports,1,7,2,1,0,0,0,1
+5,FIFA 17,2016,Sports,Electronic Arts,1.26,7.95,0.12,1.61,10.94,Electronic Arts,1,7,2,1,0,0,0,1
+6,Uncharted (PS4),2016,Action,Sony Interactive Entertainment,4.49,3.93,0.21,1.7,10.33,Sony Interactive Entertainment,1,15,2,1,0,0,0,1
+7,Spider-Man (PS4),2018,Action-Adventure,Sony Interactive Entertainment,3.64,3.39,0.32,1.41,8.76,Sony Interactive Entertainment,1,16,2,1,0,1,0,1
+8,Call of Duty: Infinite Warfare,2016,Shooter,Activision,3.11,3.83,0.19,1.36,8.48,Activision,1,30,5,0,0,1,0,0
+9,Fallout 4,2015,Role-Playing,Bethesda Softworks,2.91,3.97,0.27,1.34,8.48,Bethesda Softworks,1,9,2,1,0,0,0,1
+10,FIFA 16,2015,Sports,EA Sports,1.15,5.77,0.07,1.23,8.22,EA Sports,1,7,2,1,0,0,0,1
+11,Star Wars Battlefront 2015,2015,Shooter,Electronic Arts,3.31,3.19,0.23,1.3,8.03,Electronic Arts,1,26,4,1,0,0,0,1
+12,Call of Duty: Advanced Warfare,2014,Shooter,Activision,2.84,3.34,0.14,1.22,7.53,Activision,1,30,5,0,0,1,0,0
+13,Battlefield 1,2016,Shooter,Electronic Arts,2.2,3.65,0.29,1.12,7.26,Electronic Arts,1,13,2,1,0,0,0,1
+14,The Last of Us,2014,Action-Adventure,Sony Interactive Entertainment,2.7,2.86,0.11,1.1,6.77,Sony Computer Entertainment,1,14,4,0,0,0,0,0
+15,MineCraft,2014,Misc,Sony Interactive Entertainment,1.89,3.13,0.35,0.96,6.33,Sony Computer Entertainment,1,9,1,0,0,0,0,0
+16,FIFA 15,2014,Sports,EA Sports,0.83,4.49,0.05,0.94,6.32,EA Sports,1,7,2,1,0,0,0,1
+17,God of War (PS4),2018,Action,Sony Interactive Entertainment,2.83,2.17,0.13,1.02,6.15,Sony Interactive Entertainment,1,16,4,1,0,0,0,1
+18,Horizon: Zero Dawn,2017,Action,Sony Interactive Entertainment,2.2,2.43,0.28,0.92,5.82,Sony Interactive Entertainment,1,18,3,0,0,1,0,0
+19,Destiny,2014,Shooter,Activision,2.53,2.13,0.16,0.94,5.76,Activision,1,7,1,0,0,0,0,0
+20,Uncharted: The Nathan Drake Collection,2015,Action,Sony Interactive Entertainment,2.55,2.11,0.1,0.94,5.7,Sony Computer Entertainment,1,38,5,0,0,1,1,0
+21,The Witcher 3: Wild Hunt,2015,Role-Playing,Bandai Namco Entertainment,1.48,2.82,0.28,0.81,5.39,Namco Bandai Games,1,24,5,1,0,1,0,1
+22,Final Fantasy XV,2016,Role-Playing,Square Enix,1.81,1.53,1.05,0.68,5.07,Square Enix,1,16,3,0,0,0,0,0
+23,Crash Bandicoot N. Sane Trilogy,2017,Platform,Activision,1.09,2.92,0.07,0.74,4.83,Activision,1,31,5,0,0,0,1,0
+24,Monster Hunter: World,2018,Action,Capcom,1.03,1.06,2.17,0.42,4.67,Capcom,1,21,3,0,0,1,0,0
+25,Overwatch,2016,Shooter,Blizzard Entertainment,1.84,1.8,0.17,0.73,4.54,Blizzard Entertainment,1,9,1,0,0,0,0,0
+26,Star Wars Battlefront II (2017),2017,Shooter,Electronic Arts,1.7,1.99,0.12,0.73,4.53,Electronic Arts,1,31,5,1,1,0,0,1
+27,Tom Clancy's The Division,2016,Shooter,Ubisoft,1.49,2.04,0.16,0.69,4.37,Ubisoft,1,25,4,0,0,0,0,0
+28,Tom Clancy's Rainbow Six: Siege,2015,Shooter,Ubisoft,1.29,2.06,0.36,0.64,4.36,Ubisoft,1,31,5,0,0,1,0,0
+29,Watch Dogs,2014,Action-Adventure,Ubisoft,1.4,2.13,0.11,0.68,4.32,Ubisoft,1,10,2,0,0,0,0,0
+30,Call of Duty: Ghosts,2013,Shooter,Activision,1.79,1.64,0.05,0.69,4.17,Activision,1,20,4,0,0,1,0,0
+31,Assassin's Creed: Unity,2014,Action,Ubisoft,1.25,2.16,0.09,0.65,4.14,Ubisoft,1,23,3,0,0,1,0,0
+32,Destiny 2,2017,Shooter,Activision,1.92,1.44,0.1,0.69,4.14,Activision,1,9,2,1,0,0,0,1
+33,Batman: Arkham Knight,2015,Action,Warner Bros. Interactive Entertainment,1.65,1.68,0.11,0.66,4.11,Warner Bros. Interactive,1,21,3,0,0,1,0,0
+34,Assassin's Creed Origins,2017,Action,Ubisoft,1.22,2.11,0.11,0.63,4.06,Ubisoft,1,24,3,0,0,0,0,0
+35,Far Cry 4,2014,Shooter,Ubisoft,1.18,2.14,0.11,0.63,4.06,Ubisoft,1,9,3,1,0,0,0,1
+36,NBA 2K16,2015,Sports,2K Sports,2.56,0.66,0.05,0.71,3.98,2K Sports,1,8,2,1,0,0,0,1
+37,Far Cry 5,2018,Action,Ubisoft,1.44,1.73,0.15,0.62,3.95,Ubisoft,1,9,3,1,0,0,0,1
+38,Battlefield 4,2013,Shooter,Electronic Arts,1.4,1.74,0.19,0.62,3.94,Electronic Arts,1,13,2,1,0,0,0,1
+39,Gran Turismo Sport,2017,Racing,Sony Interactive Entertainment,0.63,2.35,0.24,0.54,3.77,Sony Interactive Entertainment,1,18,3,0,0,0,0,0
+40,Assassin's Creed Syndicate,2015,Action,Ubisoft,0.9,2.06,0.08,0.55,3.6,Ubisoft,1,26,3,0,0,0,0,0
+41,NBA 2K17,2016,Sports,2K Sports,2.28,0.59,0.03,0.63,3.52,2K Sports,1,8,2,1,0,0,0,1
+42,Mortal Kombat X,2015,Fighting,Warner Bros. Interactive Entertainment,1.94,0.94,0.0,0.61,3.49,Warner Bros. Interactive Entertainment,1,15,3,0,1,0,0,1
+43,FIFA Soccer 14,2013,Sports,EA Sports,0.62,2.18,0.12,0.51,3.43,EA Sports,1,14,3,1,0,0,0,1
+44,The Elder Scrolls V: Skyrim,2016,Role-Playing,Bethesda Softworks,1.24,1.5,0.08,0.54,3.36,Bethesda Softworks,1,27,5,0,1,1,0,1
+45,Watch Dogs 2,2016,Action,Ubisoft,0.98,1.74,0.12,0.52,3.36,Ubisoft,1,12,3,1,0,0,0,1
+46,NBA 2K18,2017,Sports,2K Sports,2.13,0.57,0.04,0.59,3.34,2K Sports,1,8,2,1,0,0,0,1
+47,Resident Evil VII: Biohazard,2017,Action,Capcom,0.88,1.56,0.41,0.46,3.31,Capcom,1,28,4,0,1,1,0,1
+48,Madden NFL 16,2015,Sports,EA Sports,2.39,0.31,0.0,0.61,3.3,EA Sports,1,13,3,1,0,0,0,1
+49,Madden NFL 17,2016,Sports,EA Sports,2.3,0.37,0.0,0.6,3.28,EA Sports,1,13,3,1,0,0,0,1
+50,Middle-Earth: Shadow of Mordor,2014,Action,Warner Bros. Interactive Entertainment,1.03,1.6,0.05,0.51,3.19,Warner Bros. Interactive Entertainment,1,30,4,0,0,1,0,0
+51,Assassin's Creed IV: Black Flag,2013,Action-Adventure,Ubisoft,1.07,1.55,0.06,0.51,3.19,Ubisoft,1,31,5,0,1,1,0,1
+52,Tom Clancy's Ghost Recon Wildlands,2017,Shooter,Ubisoft,1.07,1.35,0.22,0.47,3.12,Ubisoft,1,34,5,0,0,0,0,0
+53,Bloodborne,2015,Role-Playing,Sony Interactive Entertainment,1.3,1.05,0.28,0.48,3.11,Sony Computer Entertainment,1,10,1,0,0,0,0,0
+54,Metal Gear Solid V: The Phantom Pain,2015,Action,Konami Digital Entertainment,0.97,1.15,0.5,0.42,3.04,Konami Digital Entertainment,1,36,7,0,1,1,0,1
+55,Killzone: Shadow Fall,2013,Shooter,Sony Interactive Entertainment,0.89,1.58,0.08,0.47,3.02,Sony Computer Entertainment,1,21,3,0,0,1,0,0
+56,inFAMOUS: Second Son,2014,Action-Adventure,Sony Interactive Entertainment,1.35,1.09,0.07,0.5,3.01,Sony Computer Entertainment,1,20,3,0,0,1,0,0
+57,Doom (2016),2016,Shooter,Bethesda Softworks,0.93,1.48,0.04,0.46,2.92,Bethesda Softworks,1,11,2,1,0,0,0,1
+58,Mafia III,2016,Action-Adventure,2K Games,0.72,1.67,0.04,0.44,2.87,2K Games,1,9,2,0,1,0,0,1
+59,Diablo III,2014,Role-Playing,Blizzard Entertainment,0.83,1.48,0.08,0.44,2.82,Blizzard Entertainment,1,10,2,0,1,0,0,1
+60,Far Cry: Primal,2016,Action-Adventure,Ubisoft,0.63,1.61,0.07,0.41,2.73,Ubisoft,1,15,3,0,0,1,0,0
+61,Need for Speed (2015),2015,Racing,Electronic Arts,0.59,1.66,0.06,0.41,2.72,Electronic Arts,1,21,4,1,0,0,0,1
+62,Madden NFL 18,2017,Sports,EA Sports,1.73,0.42,0.0,0.47,2.62,EA Sports,1,13,3,1,0,0,0,1
+63,NBA 2K15,2014,Sports,2K Sports,1.49,0.55,0.01,0.44,2.49,2K Sports,1,8,2,1,0,0,0,1
+64,Dying Light,2015,Action,Warner Bros. Interactive Entertainment,1.18,0.74,0.13,0.4,2.45,Warner Bros. Interactive,1,11,2,0,0,0,0,0
+65,Dark Souls III,2016,Role-Playing,Bandai Namco Entertainment,1.0,0.63,0.44,0.34,2.42,Namco Bandai Games,1,14,3,0,1,0,0,1
+66,Ratchet & Clank (2016),2016,Platform,Sony Interactive Entertainment,0.97,0.97,0.06,0.39,2.38,Sony Interactive Entertainment,1,22,4,1,0,0,0,1
+67,DriveClub,2014,Racing,Sony Interactive Entertainment,0.37,1.63,0.02,0.36,2.37,Sony Computer Entertainment,1,9,1,0,0,0,0,0
+68,Uncharted: The Lost Legacy,2017,Action,Sony Interactive Entertainment,0.58,1.38,0.04,0.36,2.37,Sony Interactive Entertainment,1,26,4,0,0,1,1,0
+69,Dragon Age III: Inquisition,2014,Role-Playing,Electronic Arts,1.07,0.8,0.08,0.38,2.34,Electronic Arts,1,27,4,0,1,1,0,1
+70,No Man's Sky,2016,Action-Adventure,Hello Games,0.89,0.97,0.04,0.37,2.26,Hello Games,1,12,3,0,0,0,0,0
+71,Madden NFL 15,2014,Sports,EA Sports,1.58,0.25,0.0,0.41,2.25,EA Sports,1,13,3,1,0,0,0,1
+72,Need for Speed: Payback,2017,Racing,Electronic Arts,0.62,1.18,0.04,0.34,2.18,Electronic Arts,1,23,4,0,0,1,0,0
+73,Destiny: The Taken King,2015,Shooter,Activision,0.97,0.8,0.05,0.36,2.18,Activision,1,23,4,0,0,1,0,0
+74,Need for Speed Rivals,2013,Racing,Electronic Arts,0.75,1.04,0.03,0.35,2.17,Electronic Arts,1,21,4,0,0,0,0,0
+75,PlayStation VR Worlds,2016,Misc,Sony Interactive Entertainment,0.36,1.4,0.09,0.32,2.16,Sony Interactive Entertainment,1,21,3,0,0,0,0,0
+76,Battlefield: Hardline,2015,Shooter,Electronic Arts,0.72,0.97,0.14,0.33,2.15,Electronic Arts,1,21,2,0,0,1,0,0
+77,Rise of the Tomb Raider,2016,Adventure,Square Enix,0.61,1.08,0.05,0.32,2.07,Square Enix,1,23,5,0,0,0,0,0
+78,LittleBigPlanet 3,2014,Platform,Sony Interactive Entertainment,0.78,0.93,0.01,0.34,2.06,Sony Computer Entertainment,1,17,2,1,0,0,0,1
+79,The Elder Scrolls Online,2015,MMO,Bethesda Softworks,0.74,0.98,0.0,0.33,2.05,Bethesda Softworks,1,24,4,0,0,0,0,0
+80,Middle-Earth: Shadow of War,2017,Action,Warner Bros. Interactive Entertainment,0.82,0.84,0.06,0.33,2.04,Warner Bros. Interactive Entertainment,1,27,4,0,0,1,0,0
+81,Dragon Quest XI,2017,Role-Playing,Square Enix,0.29,0.22,1.43,0.1,2.04,Square Enix,1,15,3,0,0,0,0,0
+82,Rocket League,2016,Sports,505 Games,0.37,1.34,0.0,0.31,2.02,505 Games,1,13,2,0,0,0,0,0
+83,Just Cause 3,2015,Action-Adventure,Square Enix,0.53,1.07,0.09,0.3,1.98,Square Enix,1,12,3,1,0,0,0,1
+84,Dishonored 2,2016,Action,Bethesda Softworks,0.62,1.02,0.01,0.31,1.97,Bethesda Softworks,1,12,2,1,0,0,0,1
+85,Lego Marvel Super Heroes,2013,Action,Warner Bros. Interactive Entertainment,0.59,1.0,0.01,0.3,1.91,Warner Bros. Interactive Entertainment,1,24,4,0,0,0,0,0
+86,Until Dawn,2015,Adventure,Sony Interactive Entertainment,0.62,0.92,0.06,0.3,1.9,Sony Computer Entertainment,1,10,2,0,0,0,0,0
+87,Knack,2013,Platform,Sony Interactive Entertainment,0.45,0.77,0.42,0.23,1.88,Sony Computer Entertainment,1,5,1,0,0,0,0,0
+88,The Evil Within,2014,Action,Bethesda Softworks,0.56,0.9,0.11,0.28,1.86,Bethesda Softworks,1,15,3,0,0,0,0,0
+89,The Crew,2014,Racing,Ubisoft,0.44,1.04,0.03,0.27,1.79,Ubisoft,1,8,2,0,0,0,0,0
+90,Kingdom Hearts 1.5 + 2.5 Remix,2017,Role-Playing,Square Enix,0.75,0.51,0.23,0.26,1.75,Square Enix,1,30,6,1,0,0,0,1
+91,For Honor,2017,Action,Ubisoft,0.73,0.66,0.07,0.28,1.75,Ubisoft,1,9,2,0,0,0,0,0
+92,Titanfall 2,2016,Shooter,Electronic Arts,0.75,0.62,0.06,0.28,1.72,Electronic Arts,1,11,2,1,0,0,0,1
+93,Injustice 2,2017,Fighting,Warner Bros. Interactive Entertainment,0.88,0.54,0.0,0.29,1.72,Warner Bros. Interactive Entertainment,1,11,2,1,0,0,0,1
+94,NieR Automata,2017,Role-Playing,Square Enix,0.56,0.51,0.42,0.22,1.71,Square Enix,1,13,2,0,0,0,0,0
+95,Tekken 7,2017,Fighting,Bandai Namco Entertainment,0.6,0.72,0.12,0.26,1.7,Namco Bandai Games,1,8,2,1,0,0,0,1
+96,Persona 5,2016,Role-Playing,Deep Silver,0.62,0.34,0.48,0.2,1.64,Deep Silver,1,9,2,1,0,0,0,1
+97,The Order: 1886,2015,Shooter,Sony Interactive Entertainment,0.44,0.86,0.07,0.25,1.62,Sony Computer Entertainment,1,15,3,1,0,1,0,1
+98,Wolfenstein: The New Order,2014,Shooter,Bethesda Softworks,0.48,0.84,0.03,0.25,1.61,Bethesda Softworks,1,26,4,0,0,1,0,0
+99,Detroit: Become Human,2018,Adventure,Sony Interactive Entertainment,0.55,0.67,0.12,0.24,1.57,Sony Interactive Entertainment,1,21,3,0,0,1,0,0
+100,Naruto Shippuden: Ultimate Ninja Storm 4,2016,Fighting,Bandai Namco Entertainment,0.71,0.47,0.12,0.24,1.54,Namco Bandai Games,1,40,6,1,0,1,1,1
+101,NBA 2K14,2013,Sports,2K Sports,0.91,0.35,0.01,0.27,1.54,2K Sports,1,8,2,1,0,0,0,1
+102,Tomb Raider (2013),2014,Action-Adventure,Square Enix,0.47,0.74,0.06,0.23,1.51,Square Enix,1,18,3,1,0,0,0,1
+103,Dragon Ball: Xenoverse 2,2016,Action,Bandai Namco Entertainment,0.54,0.59,0.14,0.23,1.5,Namco Bandai Games,1,24,4,1,0,1,0,1
+104,Rayman Legends,2014,Platform,Ubisoft,0.22,1.05,0.0,0.23,1.5,Ubisoft,1,14,2,0,0,0,0,0
+105,Mass Effect: Andromeda,2017,Role-Playing,Electronic Arts,0.58,0.67,0.0,0.25,1.49,Electronic Arts,1,22,3,0,0,1,0,0
+106,Dragon Ball Fighter Z,2018,Fighting,Bandai Namco Entertainment,0.61,0.51,0.12,0.23,1.46,Namco Bandai Games,1,21,4,0,0,0,0,0
+107,South Park: The Fractured But Whole,2017,Role-Playing,Ubisoft,0.62,0.57,0.0,0.24,1.43,Ubisoft,1,35,6,0,0,1,0,0
+108,The Sims 4,2017,Simulation,Electronic Arts,0.44,0.72,0.01,0.22,1.39,Electronic Arts,1,10,3,1,0,0,0,1
+109,Street Fighter V,2016,Fighting,Capcom,0.64,0.42,0.12,0.22,1.39,Capcom,1,16,3,0,1,0,0,1
+110,Wolfenstein II: The New Colossus,2017,Shooter,Bethesda Softworks,0.55,0.58,0.01,0.22,1.36,Bethesda Softworks,1,32,5,0,1,1,0,1
+111,WWE 2K18,2017,Sports,2K Sports,0.45,0.67,0.0,0.22,1.33,2K Sports,1,8,2,1,0,0,0,1
+112,Lego Star Wars: The Force Awakens,2016,Action-Adventure,Warner Bros. Interactive Entertainment,0.3,0.78,0.02,0.2,1.31,Warner Bros. Interactive Entertainment,1,33,6,0,0,1,0,0
+113,EA Sports UFC 2,2016,Sports,EA Sports,0.44,0.65,0.0,0.21,1.31,EA Sports,1,15,4,1,0,0,0,1
+114,The Last Guardian,2016,Action-Adventure,Sony Interactive Entertainment,0.4,0.58,0.13,0.19,1.29,Sony Interactive Entertainment,1,17,3,0,0,0,0,0
+115,WWE 2K16,2015,Sports,Take-Two Interactive,0.43,0.65,0.0,0.21,1.29,Take-Two Interactive,1,8,2,1,0,0,0,1
+116,Borderlands: The Handsome Collection,2015,Shooter,2K Games,0.69,0.34,0.03,0.22,1.28,2K Games,1,36,4,0,0,1,1,0
+117,Project CARS,2015,Racing,Bandai Namco Entertainment,0.29,0.76,0.04,0.19,1.28,Bandai Namco Games,1,12,2,0,0,0,0,0
+118,WWE 2K17,2016,Sports,2K Games,0.32,0.7,0.0,0.19,1.22,2K Games,1,8,2,1,0,0,0,1
+119,Guitar Hero Live,2015,Music,Activision,0.52,0.49,0.0,0.2,1.21,Activision,1,16,3,0,0,0,0,0
+120,Metal Gear Solid: Ground Zeroes,2014,Action-Adventure,Konami Digital Entertainment,0.36,0.5,0.17,0.17,1.2,Konami Digital Entertainment,1,31,5,0,0,1,0,0
+121,Mad Max (2013),2015,Action,Warner Bros. Interactive Entertainment,0.38,0.59,0.05,0.19,1.2,Warner Bros. Interactive Entertainment,1,14,3,1,0,0,0,1
+122,Shadow of the Colossus,2018,Action-Adventure,Sony Interactive Entertainment,0.44,0.52,0.05,0.19,1.2,Sony Interactive Entertainment,1,22,4,0,0,0,0,0
+123,Kingdom Hearts HD 2.8 Final Chapter Prologue,2017,Role-Playing,Square Enix,0.57,0.25,0.2,0.17,1.2,Square Enix,1,44,7,1,0,0,1,1
+124,Dragon Ball: XenoVerse,2015,Fighting,Bandai Namco Entertainment,0.33,0.55,0.14,0.17,1.19,Namco Bandai Games,1,22,3,0,0,1,0,0
+125,LEGO Dimensions,2015,Action,Warner Bros. Interactive Entertainment,0.48,0.5,0.0,0.2,1.18,Warner Bros. Interactive Entertainment,1,15,2,0,0,0,0,0
+126,LEGO Jurassic World,2015,Action,Warner Bros. Interactive Entertainment,0.41,0.56,0.02,0.19,1.18,Warner Bros. Interactive Entertainment,1,19,3,0,0,0,0,0
+127,WWE 2K15,2014,Sports,2K Sports,0.4,0.57,0.0,0.19,1.16,2K Sports,1,8,2,1,0,0,0,1
+128,MLB The Show 17,2017,Sports,Sony Interactive Entertainment,0.94,0.0,0.0,0.22,1.16,Sony Interactive Entertainment,1,15,4,1,0,0,0,1
+129,LEGO Worlds,2017,Misc,Warner Bros. Interactive Entertainment,0.21,0.72,0.04,0.17,1.14,Warner Bros. Interactive Entertainment,1,11,2,0,0,0,0,0
+130,The Elder Scrolls V: Skyrim PSVR,2017,Role-Playing,Bethesda Softworks,0.47,0.47,0.01,0.19,1.13,Bethesda Softworks,1,32,6,0,1,1,0,1
+131,LEGO Marvel Super Heroes 2,2017,Action,Warner Bros. Interactive Entertainment,0.33,0.6,0.0,0.18,1.11,Warner Bros. Interactive Entertainment,1,26,5,1,0,0,0,1
+132,EA Sports UFC,2014,Fighting,Electronic Arts,0.49,0.43,0.01,0.18,1.11,Electronic Arts,1,13,3,0,0,0,0,0
+133,Final Fantasy XII: The Zodiac Age,2017,Role-Playing,Square Enix,0.37,0.41,0.16,0.15,1.1,Square Enix,1,33,6,0,0,1,0,0
+134,Alien: Isolation,2014,Adventure,Sega,0.29,0.59,0.05,0.16,1.09,Sega,1,16,2,0,0,1,0,0
+135,MLB The Show 18,2018,Sports,Sony Interactive Entertainment,0.86,0.0,0.0,0.2,1.06,Sony Interactive Entertainment,1,15,4,1,0,0,0,1
+136,The Evil Within II,2017,Action,Bethesda Softworks,0.31,0.49,0.09,0.15,1.05,Bethesda Softworks,1,18,4,0,1,0,0,1
+137,Prey (2017),2017,Shooter,Bethesda Softworks,0.25,0.62,0.02,0.16,1.04,Bethesda Softworks,1,11,2,1,0,0,0,1
+138,Final Fantasy Type-0,2015,Role-Playing,Square Enix,0.4,0.33,0.16,0.15,1.04,Square Enix,1,20,3,1,0,1,0,1
+139,Ni-Oh,2017,Action,Koei Tecmo,0.34,0.36,0.2,0.14,1.03,Tecmo Koei,1,5,1,0,0,1,0,0
+140,MLB 15: The Show,2015,Sports,Sony Interactive Entertainment,0.75,0.08,0.0,0.19,1.01,Sony Computer Entertainment,1,16,4,1,0,1,0,1
+141,Steep,2016,Sports,Ubisoft,0.23,0.6,0.02,0.15,1.01,Ubisoft,1,5,1,0,0,0,0,0
+142,LEGO Marvel's Avengers,2016,Action,Warner Bros. Interactive Entertainment,0.31,0.53,0.01,0.16,1.01,Warner Bros. Interactive Entertainment,1,22,3,0,0,0,0,0
+143,Evolve,2015,Shooter,2K Games,0.38,0.41,0.05,0.16,1.01,2K Games,1,6,1,0,0,0,0,0
+144,Injustice: Gods Among Us,2013,Fighting,Warner Bros. Interactive Entertainment,0.46,0.35,0.0,0.17,0.98,Warner Bros. Interactive Entertainment,1,24,4,0,0,1,0,0
+145,EA Sports UFC 3,2018,Sports,EA Sports,0.4,0.41,0.01,0.16,0.97,EA Sports,1,15,4,1,0,0,0,1
+146,Madden NFL 25,2013,Sports,EA Sports,0.64,0.15,0.0,0.17,0.96,EA Sports,1,13,3,1,0,0,0,1
+147,MLB 16: The Show,2016,Sports,Sony Interactive Entertainment,0.78,0.0,0.0,0.18,0.96,Sony Computer Entertainment,1,16,4,1,0,1,0,1
+148,Lego Batman 3: Beyond Gotham,2014,Action,Warner Bros. Interactive Entertainment,0.37,0.42,0.0,0.16,0.94,Warner Bros. Interactive Entertainment,1,28,5,1,0,1,0,1
+149,Final Fantasy X/X-2 HD Remaster,2015,Role-Playing,Square Enix,0.34,0.36,0.07,0.14,0.9,Square Enix,1,31,5,1,1,1,1,1
+150,Ni no Kuni II: Revenant Kingdom,2018,Role-Playing,Bandai Namco Entertainment,0.33,0.31,0.12,0.13,0.89,Namco Bandai Games,1,31,6,0,1,1,0,1
+151,God of War III,2015,Action,Sony Interactive Entertainment,0.4,0.33,0.02,0.15,0.89,Sony Computer Entertainment,1,14,4,0,1,0,0,1
+152,Fortnite,2017,Action,Gearbox Software,0.42,0.32,0.0,0.15,0.89,Gearbox Software,1,8,1,0,0,0,0,0
+153,LEGO Harry Potter Collection,2016,Action,Warner Bros. Interactive Entertainment,0.07,0.68,0.0,0.13,0.88,Warner Bros. Interactive Entertainment,1,28,4,0,0,0,1,0
+154,Minecraft: Story Mode,2015,Adventure,Mojang,0.31,0.42,0.0,0.14,0.87,Mojang,1,21,3,0,0,1,0,0
+155,BioShock The Collection,2016,Shooter,2K Games,0.41,0.28,0.03,0.14,0.86,2K Games,1,23,3,0,0,0,1,0
+156,Thief 4,2014,Action,Square Enix,0.28,0.41,0.03,0.13,0.85,Square Enix,1,7,2,1,0,0,0,1
+157,Until Dawn: Rush of Blood,2016,Shooter,Sony Interactive Entertainment,0.5,0.21,0.0,0.15,0.85,Sony Interactive Entertainment,1,25,5,0,0,1,0,0
+158,Disney Infinity 3.0,2015,Action,Disney Interactive Studios,0.31,0.4,0.0,0.14,0.85,Disney Interactive Studios,1,19,3,1,0,0,0,1
+159,Farming Simulator 17,2016,Simulation,Focus Home Interactive,0.19,0.52,0.01,0.13,0.85,Focus Home Interactive,1,20,3,1,0,0,0,1
+160,The Crew 2,2018,Racing,Ubisoft,0.22,0.42,0.05,0.12,0.82,Ubisoft,1,10,3,1,0,0,0,1
+161,Pro Evolution Soccer 2016,2015,Sports,Konami Digital Entertainment,0.14,0.43,0.14,0.1,0.82,Konami Digital Entertainment,1,25,4,1,0,0,0,1
+162,ARK: Survival Evolved,2017,Action,Studio Wildcard,0.28,0.29,0.14,0.11,0.81,Studio Wildcard,1,21,3,0,0,1,0,0
+163,Dragon Quest Heroes: The World's Tree Woe and the Blight Below,2015,Action,Square Enix,0.21,0.14,0.39,0.07,0.81,Square Enix,1,62,11,0,0,1,0,0
+164,Assassin's Creed The Ezio Collection,2016,Action,Ubisoft,0.14,0.52,0.02,0.12,0.79,Ubisoft,1,36,5,0,0,0,1,0
+165,Final Fantasy XIV: A Realm Reborn,2014,MMO,Square Enix,0.35,0.23,0.08,0.12,0.79,Square Enix,1,33,6,0,0,1,0,0
+166,Destiny: The Collection,2016,Shooter,Activision,0.24,0.4,0.02,0.12,0.78,Activision,1,23,3,0,0,1,1,0
+167,F1 2016 (Codemasters),2016,Racing,Codemasters,0.07,0.56,0.03,0.11,0.78,Codemasters,1,21,3,1,0,0,0,1
+168,Hitman (2016),2017,Action,Square Enix,0.24,0.36,0.06,0.11,0.78,Square Enix,1,13,2,1,0,0,0,1
+169,Pro Evolution Soccer 2015,2014,Sports,Konami Digital Entertainment,0.09,0.45,0.12,0.1,0.76,Konami Digital Entertainment,1,25,4,1,0,0,0,1
+170,LEGO City Undercover,2017,Platform,Warner Bros. Interactive Entertainment,0.17,0.46,0.01,0.12,0.75,Warner Bros. Interactive Entertainment,1,20,3,0,0,0,0,0
+171,Pro Evolution Soccer 2018,2017,Sports,Konami Digital Entertainment,0.12,0.36,0.19,0.09,0.75,Konami Digital Entertainment,1,25,4,1,0,0,0,1
+172,Disney Infinity 2.0: Marvel Super Heroes,2014,Action-Adventure,Disney Interactive Studios,0.37,0.25,0.0,0.13,0.75,Disney Interactive Studios,1,40,6,1,0,1,0,1
+173,Pro Evolution Soccer 2017,2016,Sports,Konami Digital Entertainment,0.08,0.41,0.18,0.09,0.75,Konami Digital Entertainment,1,25,4,1,0,0,0,1
+174,Sniper Elite 3,2014,Shooter,505 Games,0.25,0.37,0.0,0.12,0.74,505 Games,1,14,3,1,0,0,0,1
+175,MLB 14 The Show,2014,Sports,Sony Interactive Entertainment,0.59,0.0,0.0,0.14,0.73,Sony Computer Entertainment,1,15,4,1,0,0,0,1
+176,WipEout Omega Collection,2017,Racing,Sony Interactive Entertainment,0.12,0.49,0.0,0.11,0.72,Sony Interactive Entertainment,1,24,3,0,0,0,1,0
+177,Deus Ex: Mankind Divided,2016,Role-Playing,Square Enix,0.25,0.34,0.01,0.12,0.72,Square Enix,1,24,4,0,0,1,0,0
+178,The LEGO Movie Videogame,2014,Action-Adventure,Warner Bros. Interactive Entertainment,0.26,0.32,0.01,0.11,0.71,Warner Bros. Interactive Entertainment,1,24,4,0,0,0,0,0
+179,Marvel vs. Capcom: Infinite,2017,Fighting,Capcom,0.36,0.19,0.04,0.11,0.7,Capcom,1,27,4,0,0,1,0,0
+180,Dark Souls II,2015,Role-Playing,Bandai Namco Entertainment,0.27,0.23,0.09,0.1,0.69,Namco Bandai Games,1,13,3,0,1,0,0,1
+181,Yakuza 6,2016,Adventure,Sega,0.16,0.1,0.38,0.05,0.69,Sega,1,8,2,1,0,0,0,1
+182,F1 2015,2015,Racing,Codemasters,0.1,0.45,0.04,0.1,0.68,Codemasters,1,7,2,1,0,0,0,1
+183,METRO 2033,2014,Shooter,Deep Silver,0.22,0.31,0.05,0.1,0.68,Deep Silver,1,10,2,1,0,0,0,1
+184,Rocksmith 2014,2014,Music,Ubisoft,0.38,0.17,0.0,0.12,0.67,Ubisoft,1,14,2,1,0,0,0,1
+185,NHL 16,2015,Sports,EA Sports,0.38,0.16,0.0,0.12,0.66,EA Sports,1,6,2,1,0,0,0,1
+186,Plants vs Zombies: Garden Warfare,2014,Shooter,Electronic Arts,0.24,0.3,0.01,0.11,0.66,Electronic Arts,1,33,5,0,0,1,0,0
+187,Tales of Berseria,2016,Role-Playing,Bandai Namco Entertainment,0.22,0.1,0.26,0.07,0.65,Namco Bandai Games,1,17,3,0,0,0,0,0
+188,Yakuza Zero: The Place of Oath,2015,Adventure,Sega,0.22,0.16,0.19,0.08,0.65,Sega,1,30,6,0,0,1,0,0
+189,One Piece: Burning Blood,2016,Fighting,Bandai Namco Entertainment,0.21,0.26,0.09,0.09,0.65,Namco Bandai Games,1,24,4,0,0,1,0,0
+190,Batman: Return to Arkham,2016,Action,Warner Bros. Interactive Entertainment,0.15,0.39,0.01,0.1,0.64,Warner Bros. Interactive Entertainment,1,24,4,0,0,1,0,0
+191,Plants vs. Zombies: Garden Warfare 2,2016,Shooter,Electronic Arts,0.22,0.31,0.0,0.1,0.63,Electronic Arts,1,36,6,1,0,1,0,1
+192,LEGO The Hobbit,2014,Action-Adventure,Warner Bros. Interactive Entertainment,0.14,0.39,0.0,0.1,0.62,Warner Bros. Interactive Entertainment,1,15,3,0,0,0,0,0
+193,World of Final Fantasy,2016,Role-Playing,Square Enix,0.24,0.21,0.09,0.09,0.62,Square Enix,1,22,4,0,0,0,0,0
+194,F1 2017,2017,Racing,Koch Media,0.04,0.47,0.02,0.09,0.62,Koch Media,1,7,2,1,0,0,0,1
+195,NHL 15,2014,Sports,EA Sports,0.32,0.19,0.0,0.11,0.62,EA Sports,1,6,2,1,0,0,0,1
+196,Knowledge is Power,2017,Party,Sony Interactive Entertainment,0.05,0.47,0.0,0.09,0.61,Sony Interactive Entertainment,1,18,3,0,0,0,0,0
+197,L.A. Noire,2017,Adventure,Rockstar Games,0.18,0.32,0.0,0.1,0.6,Rockstar Games,1,10,2,0,0,0,0,0
+198,Hidden Agenda,2017,Adventure,Sony Interactive Entertainment,0.08,0.42,0.0,0.09,0.59,Sony Interactive Entertainment,1,13,2,0,0,0,0,0
+199,Call of Duty: Modern Warfare Remastered,2017,Shooter,Activision,0.17,0.3,0.03,0.09,0.58,Activision,1,39,6,0,0,1,1,0
+200,Dragon Quest Builders: Revive Alefgard,2016,Role-Playing,Square Enix,0.12,0.17,0.24,0.06,0.58,Square Enix,1,38,5,0,0,1,0,0
+201,The Lego Ninjago Movie Videogame,2017,Action,Warner Bros. Interactive Entertainment,0.16,0.32,0.0,0.09,0.57,Warner Bros. Interactive Entertainment,1,32,5,0,0,0,0,0
+202,Resident Evil: Revelations 2,2015,Action,Capcom,0.14,0.25,0.11,0.07,0.57,Capcom,1,28,4,1,0,1,0,1
+203,Rock Band 4,2015,Music,Harmonix Music Systems,0.41,0.06,0.0,0.1,0.57,Harmonix Music Systems,1,11,3,1,0,0,0,1
+204,NHL 18,2017,Sports,EA Sports,0.31,0.16,0.0,0.1,0.57,EA Sports,1,6,2,1,0,0,0,1
+205,Everybody's Golf,2017,Sports,Sony Interactive Entertainment,0.12,0.22,0.17,0.06,0.56,Sony Interactive Entertainment,1,16,2,0,0,0,0,0
+206,The Amazing Spider-Man 2 (2014),2014,Action-Adventure,Activision,0.2,0.26,0.02,0.09,0.56,Activision,1,31,5,1,0,1,0,1
+207,DOOM VFR,2017,Shooter,Bethesda Softworks,0.22,0.25,0.0,0.09,0.56,Bethesda Softworks,1,8,2,0,0,0,0,0
+208,Sonic Forces,2017,Platform,Sega,0.15,0.31,0.01,0.09,0.56,Sega,1,12,2,0,0,0,0,0
+209,Kingdom Come: Deliverance,2018,Role-Playing,Deep Silver,0.18,0.28,0.0,0.09,0.56,Deep Silver,1,25,3,0,0,1,0,0
+210,Lords of the Fallen,2014,Role-Playing,Square Enix,0.2,0.24,0.02,0.09,0.55,Square Enix,1,19,4,0,0,0,0,0
+211,Sniper Elite 4,2017,Shooter,Rebellion,0.21,0.25,0.0,0.09,0.55,Rebellion Developments,1,14,3,1,0,0,0,1
+212,Rory McIlroy PGA Tour,2015,Sports,Electronic Arts,0.19,0.27,0.0,0.09,0.55,Electronic Arts,1,21,4,0,0,0,0,0
+213,Project CARS 2,2017,Racing,Bandai Namco Entertainment,0.1,0.35,0.02,0.08,0.55,Namco Bandai Games,1,14,3,1,0,0,0,1
+214,Skylanders: Trap Team,2014,Platform,Activision,0.25,0.18,0.0,0.09,0.52,Activision,1,21,3,0,0,1,0,0
+215,NHL 17,2016,Sports,EA Sports,0.32,0.11,0.0,0.09,0.52,EA Sports,1,6,2,1,0,0,0,1
+216,One Piece: Pirate Warriors 3,2015,Action,Bandai Namco Entertainment,0.11,0.22,0.11,0.06,0.52,Namco Bandai Games,1,28,5,1,0,1,0,1
+217,DiRT Rally,2016,Racing,Codemasters,0.13,0.3,0.0,0.08,0.51,Codemasters,1,10,2,0,0,0,0,0
+218,Homefront: The Revolution,2016,Shooter,Deep Silver,0.11,0.29,0.04,0.07,0.5,Deep Silver,1,25,3,0,0,1,0,0
+219,Attack on Titan (KOEI),2016,Action,Koei Tecmo,0.08,0.24,0.12,0.06,0.5,Tecmo Koei,1,22,4,0,0,0,0,0
+220,DiRT 4,2017,Racing,Codemasters,0.1,0.3,0.02,0.07,0.49,Codemasters,0,6,2,1,0,0,0,1
+221,Farpoint,2017,Shooter,Sony Interactive Entertainment,0.0,0.38,0.04,0.06,0.48,Sony Interactive Entertainment,0,8,1,0,0,0,0,0
+222,Battleborn,2016,Shooter,2K Games,0.25,0.12,0.03,0.08,0.48,2K Games,0,10,1,0,0,0,0,0
+223,A Way Out,2018,Action,Electronic Arts,0.23,0.16,0.0,0.08,0.48,Electronic Arts,0,9,3,0,0,0,0,0
+224,Friday the 13th: The Game,2017,Action,Gun Media,0.29,0.09,0.03,0.08,0.48,Gun Media,0,25,5,1,0,1,0,1
+225,The Walking Dead: A Telltale Games Series,2014,Adventure,Telltale Games,0.12,0.26,0.03,0.07,0.48,Telltale Games,0,41,7,0,0,1,0,0
+226,Wolfenstein: The Old Blood,2015,Shooter,Bethesda Softworks,0.13,0.25,0.02,0.07,0.48,Bethesda Softworks,0,26,4,0,0,1,0,0
+227,Deadpool,2015,Action,Activision,0.26,0.13,0.0,0.08,0.47,Activision,0,8,1,0,0,0,0,0
+228,Dragon Quest Heroes II: Twin Kings and the Prophecy's End,2016,Action,Square Enix,0.05,0.09,0.3,0.03,0.47,Square Enix,0,57,10,0,1,1,0,1
+229,TrackMania Turbo,2016,Racing,Ubisoft,0.04,0.35,0.0,0.07,0.47,Ubisoft,0,16,2,0,0,0,0,0
+230,Knack 2,2017,Platform,Sony Interactive Entertainment,0.14,0.25,0.01,0.07,0.47,Sony Interactive Entertainment,0,7,2,1,0,0,0,1
+231,Just Dance 2014,2013,Music,Ubisoft,0.21,0.18,0.0,0.08,0.47,Ubisoft,0,15,3,1,0,0,0,1
+232,Dissidia Final Fantasy NT,2018,Fighting,Square Enix,0.19,0.06,0.16,0.05,0.46,Square Enix,0,25,4,0,0,0,0,0
+233,Skylanders: SuperChargers,2015,Action-Adventure,Activision,0.29,0.09,0.0,0.08,0.45,Activision,0,25,2,0,0,1,0,0
+234,Yakuza Kiwami,2016,Adventure,Sega,0.13,0.07,0.21,0.04,0.45,Sega,0,13,2,0,0,0,0,0
+235,Tales of Zestiria,2015,Role-Playing,Bandai Namco Entertainment,0.18,0.16,0.04,0.07,0.45,Namco Bandai Games,0,17,3,0,0,0,0,0
+236,Star Ocean 5: Integrity and Faithlessness,2016,Role-Playing,Square Enix,0.1,0.13,0.16,0.05,0.45,Square Enix,0,41,6,1,0,1,0,1
+237,Sleeping Dogs,2014,Action,Square Enix,0.16,0.21,0.0,0.07,0.44,Square Enix,0,13,2,0,0,0,0,0
+238,Skylanders SWAP Force,2013,Misc,Activision,0.23,0.14,0.0,0.08,0.44,Activision,0,21,3,0,0,0,0,0
+239,Skylanders Imaginators,2016,Platform,Activision,0.18,0.18,0.0,0.07,0.43,Activision,0,22,2,0,0,0,0,0
+240,Trials Fusion,2014,Misc,Ubisoft,0.13,0.23,0.01,0.07,0.43,Ubisoft,0,13,2,0,0,0,0,0
+241,Saints Row IV,2015,Action,Deep Silver,0.15,0.18,0.03,0.06,0.42,Deep Silver,0,13,3,0,1,0,0,1
+242,Dishonored,2015,Action,Bethesda Softworks,0.12,0.21,0.02,0.06,0.42,Bethesda Softworks,0,10,1,0,0,0,0,0
+243,Mirror's Edge 2,2016,Platform,Electronic Arts,0.13,0.19,0.03,0.06,0.42,Electronic Arts,0,15,3,1,0,0,0,1
+244,Farming Simulator 2015,2015,Simulation,Koch Media,0.13,0.22,0.0,0.07,0.41,Koch Media,0,22,3,1,0,0,0,1
+245,Just Dance 2015,2014,Music,Ubisoft,0.21,0.13,0.0,0.07,0.41,Ubisoft,0,15,3,1,0,0,0,1
+246,Sword Art Online: Hollow Realization,2016,Role-Playing,Bandai Namco Entertainment,0.18,0.06,0.12,0.05,0.41,Namco Bandai Games,0,36,5,0,0,1,0,0
+247,Just Dance 2016,2015,Music,Ubisoft,0.19,0.13,0.0,0.07,0.39,Ubisoft,0,15,3,1,0,0,0,1
+248,Batman: Arkham VR,2016,Action,Warner Bros. Interactive Entertainment,0.32,0.0,0.0,0.07,0.39,Warner Bros. Interactive Entertainment,0,17,3,0,0,1,0,0
+249,Little Nightmares,2017,Platform,Bandai Namco Entertainment,0.18,0.12,0.02,0.06,0.39,Namco Bandai Games,0,17,2,0,0,0,0,0
+250,Tropico 5,2015,Simulation,Kalypso Media,0.07,0.18,0.08,0.05,0.38,Kalypso Media,0,9,2,1,0,0,0,1
+251,Life is Strange,2016,Adventure,Square Enix,0.11,0.16,0.05,0.05,0.37,Square Enix,0,15,3,0,0,0,0,0
+252,Resident Evil Zero,2016,Action-Adventure,Capcom,0.07,0.18,0.07,0.05,0.37,Capcom,0,18,3,0,0,0,0,0
+253,Yakuza Kiwami 2,2017,Action,Sega,0.08,0.06,0.19,0.03,0.37,Sega,0,15,3,1,0,0,0,1
+254,Vampyr,2018,Role-Playing,Focus Home Interactive,0.12,0.19,0.0,0.06,0.37,Focus Home Interactive,0,6,1,0,0,0,0,0
+255,Okami,2017,Action,Capcom,0.16,0.12,0.03,0.06,0.36,Capcom,0,5,1,0,0,0,0,0
+256,Sniper: Ghost Warrior 3,2017,Shooter,City Interactive,0.14,0.15,0.03,0.06,0.36,City Interactive,0,23,4,1,0,1,0,1
+257,Hokuto ga Gotoku,2018,Action,Sega,0.09,0.05,0.18,0.03,0.36,Sega,0,16,3,0,0,0,0,0
+258,Sword Art Online: Lost Song,2015,Role-Playing,Bandai Namco Entertainment,0.19,0.11,0.0,0.06,0.36,Namco Bandai Games,0,27,5,0,0,1,0,0
+259,Disgaea 5: Alliance of Vengeance,2015,Role-Playing,NIS America,0.15,0.08,0.07,0.05,0.35,NIS America,0,32,5,1,0,1,0,1
+260,Dead or Alive 5,2015,Fighting,Koei Tecmo,0.09,0.13,0.09,0.04,0.35,Tecmo Koei,0,15,4,1,0,0,0,1
+261,Gravity Rush 2,2017,Action-Adventure,Sony Interactive Entertainment,0.13,0.05,0.13,0.04,0.35,Sony Interactive Entertainment,0,14,3,1,0,0,0,1
+262,Odin Sphere: Leifthrasir,2016,Role-Playing,NIS America,0.14,0.07,0.09,0.04,0.34,NIS America,0,24,3,0,0,1,0,0
+263,Divinity: Original Sin,2015,Role-Playing,Focus Home Interactive,0.13,0.13,0.04,0.05,0.34,Focus Home Interactive,0,22,3,0,0,1,0,0
+264,The King of Fighters XIV,2016,Fighting,Deep Silver,0.21,0.02,0.06,0.05,0.34,Deep Silver,0,24,5,0,0,0,0,0
+265,Dishonored: Death of the Outsider,2017,Action,Bethesda Softworks,0.1,0.18,0.0,0.05,0.33,Bethesda Softworks,0,33,5,0,0,1,0,0
+266,Valkyria Chronicles,2016,Role-Playing,Sega,0.14,0.08,0.08,0.04,0.33,Sega,0,19,2,0,0,0,0,0
+267,Murdered: Soul Suspect,2014,Action-Adventure,Square Enix,0.09,0.17,0.02,0.05,0.33,Square Enix,0,22,3,0,0,1,0,0
+268,Payday 2,2015,Shooter,505 Games,0.12,0.14,0.0,0.05,0.32,505 Games,0,8,2,1,0,0,0,1
+269,UEFA Euro 2016,2016,Sports,Konami Digital Entertainment,0.0,0.22,0.05,0.04,0.31,Konami Digital Entertainment,0,14,3,1,0,0,0,1
+270,DmC: Devil May Cry,2015,Action,Capcom,0.12,0.13,0.0,0.05,0.31,Capcom,0,18,4,0,0,1,0,0
+271,Sonic Mania,2017,Platform,Sega,0.1,0.15,0.01,0.05,0.31,Sega,0,11,2,0,0,0,0,0
+272,J Stars Victory Vs.,2015,Fighting,Bandai Namco Entertainment,0.11,0.14,0.0,0.05,0.31,Namco Bandai Games,0,19,4,0,0,0,0,0
+273,XCOM 2,2016,Strategy,2K Games,0.16,0.1,0.0,0.05,0.31,2K Games,0,6,2,1,0,0,0,1
+274,Dynasty Warriors 8: Xtreme Legends,2014,Misc,Koei Tecmo,0.09,0.12,0.06,0.04,0.31,Tecmo Koei,0,34,5,1,0,1,0,1
+275,Cities: Skylines,2017,Simulation,Koch Media,0.15,0.07,0.04,0.05,0.3,Koch Media,0,16,2,0,0,1,0,0
+276,Saint Seiya: Soldiers' Soul,2015,Fighting,Bandai Namco Entertainment,0.0,0.21,0.05,0.04,0.3,Namco Bandai Games,0,27,4,0,0,1,0,0
+277,Just Dance 2018,2017,Music,Ubisoft,0.1,0.15,0.0,0.05,0.3,Ubisoft,0,15,3,1,0,0,0,1
+278,The Walking Dead: Season Two,2014,Misc,Square Enix,0.13,0.09,0.03,0.05,0.3,Square Enix,0,28,5,0,0,1,0,0
+279,Sword Art Online: Fatal Bullet,2018,Role-Playing,Bandai Namco Entertainment,0.11,0.03,0.13,0.03,0.29,Namco Bandai Games,0,30,5,0,0,1,0,0
+280,Naruto to Boruto: Shinobi Striker,2018,Action,Bandai Namco Entertainment,0.19,0.03,0.02,0.05,0.29,Bandai Namco Games,0,33,5,0,0,1,0,0
+281,Yooka-Laylee,2017,Platform,Sold Out,0.09,0.16,0.0,0.05,0.29,Sold Out,0,12,1,0,0,1,0,0
+282,Cars 3: Driven to Win,2017,Racing,Warner Bros. Interactive Entertainment,0.06,0.18,0.01,0.04,0.29,Warner Bros. Interactive Entertainment,0,21,5,1,0,1,0,1
+283,Metal Gear Solid V: The Definitive Experience,2016,Action,Konami Digital Entertainment,0.13,0.08,0.03,0.04,0.29,Konami Digital Entertainment,0,45,7,0,1,1,1,1
+284,Sherlock Holmes: Crimes & Punishments,2014,Adventure,Focus Home Interactive,0.1,0.14,0.0,0.05,0.29,Focus Home Interactive,0,37,5,0,0,1,0,0
+285,Star Trek Bridge Crew VR,2017,Action,Ubisoft,0.11,0.12,0.0,0.05,0.28,Ubisoft,0,24,5,0,0,0,0,0
+286,The Heavy Rain and Beyond: Two Souls Collection,2016,Action,Sony Interactive Entertainment,0.0,0.24,0.0,0.04,0.28,Sony Computer Entertainment,0,47,8,0,0,1,1,0
+287,Spintires: MudRunner,2017,Simulation,Focus Home Interactive,0.11,0.12,0.0,0.05,0.28,Focus Home Interactive,0,20,2,0,0,1,0,0
+288,Onechanbara Z2: Chaos,2014,Action,NIS America,0.16,0.03,0.05,0.04,0.28,NIS America,0,21,3,1,0,1,0,1
+289,Secret of Mana,2018,Role-Playing,Square Enix,0.06,0.12,0.05,0.04,0.28,Square Enix,0,14,3,0,0,0,0,0
+290,Gundam Versus,2017,Action,Bandai Namco Entertainment,0.08,0.0,0.18,0.02,0.28,Namco Bandai Games,0,13,2,0,0,0,0,0
+291,NBA Live 14,2013,Sports,EA Sports,0.17,0.05,0.0,0.05,0.27,EA Sports,0,11,3,1,0,0,0,1
+292,Bravo Team VR,2018,Shooter,Sony Interactive Entertainment,0.12,0.09,0.02,0.04,0.27,Sony Interactive Entertainment,0,13,3,0,0,0,0,0
+293,Killing Floor 2,2016,Shooter,Tripwire Interactive,0.19,0.03,0.0,0.05,0.27,Tripwire Interactive,0,15,3,1,0,0,0,1
+294,Robinson: The Journey,2016,Action-Adventure,Sony Interactive Entertainment,0.14,0.09,0.0,0.05,0.27,Sony Interactive Entertainment,0,21,3,0,0,1,0,0
+295,DriveClub VR,2016,Racing,Sony Interactive Entertainment,0.12,0.09,0.01,0.04,0.27,Sony Interactive Entertainment,0,12,2,0,0,0,0,0
+296,Fate/Extella: The Umbral Star,2016,Action,PQube,0.12,0.0,0.12,0.03,0.27,PQube,0,29,4,0,0,1,0,0
+297,Ultimate Marvel vs. Capcom 3,2017,Fighting,Capcom,0.19,0.0,0.02,0.04,0.26,Capcom,0,28,5,1,0,0,1,1
+298,New Danganronpa V3: Minna no Koroshiai Shin Gakki,2017,Adventure,NIS America,0.09,0.05,0.07,0.03,0.25,NIS America,0,49,8,1,0,1,0,1
+299,Samurai Warriors 4,2014,Fighting,Koei Tecmo,0.08,0.07,0.06,0.03,0.25,Tecmo Koei,0,18,3,1,0,0,0,1
+300,Darksiders III,2018,Action,THQ Nordic,0.13,0.07,0.0,0.04,0.25,THQ Nordic,0,14,2,0,1,0,0,1
+301,NBA Live 15,2014,Sports,Electronic Arts,0.16,0.04,0.0,0.04,0.25,Electronic Arts,0,11,3,1,0,0,0,1
+302,NBA Live 18,2017,Sports,EA Sports,0.2,0.0,0.0,0.05,0.24,EA Sports,0,11,3,1,0,0,0,1
+303,Tearaway Unfolded,2015,Platform,Sony Interactive Entertainment,0.07,0.13,0.0,0.04,0.24,Sony Computer Entertainment,0,17,2,0,0,0,0,0
+304,.hack//G.U. Last Recode,2017,Role-Playing,Bandai Namco Entertainment,0.1,0.04,0.08,0.03,0.24,Namco Bandai Games,0,23,3,0,0,0,0,0
+305,Ride,2015,Racing,Milestone S.r.l.,0.04,0.13,0.03,0.03,0.24,Milestone S.r.l.,0,4,1,0,0,0,0,0
+306,Just Dance 2017,2016,Misc,Ubisoft,0.08,0.12,0.0,0.04,0.24,Ubisoft,0,15,3,1,0,0,0,1
+307,The Escapists 2,2017,Action,Sold Out,0.04,0.16,0.0,0.04,0.24,Sold Out,0,15,3,1,0,0,0,1
+308,Transformers: Devastation,2015,Action,Activision,0.11,0.09,0.0,0.04,0.24,Activision,0,25,2,0,0,1,0,0
+309,Darksiders II,2015,Action-Adventure,THQ Nordic,0.1,0.1,0.0,0.04,0.24,Nordic Games,0,13,2,0,1,0,0,1
+310,Jikkyou Powerful Pro Baseball 2016,2016,Sports,Konami Digital Entertainment,0.0,0.0,0.24,0.0,0.24,Konami Digital Entertainment,0,34,5,1,0,0,0,1
+311,The Elder Scrolls Online: Morrowind,2017,MMO,Bethesda Softworks,0.11,0.09,0.0,0.04,0.24,Bethesda Softworks,0,35,5,0,0,1,0,0
+312,Digimon World: Next Order,2017,Role-Playing,Bandai Namco Entertainment,0.13,0.05,0.02,0.04,0.24,Namco Bandai Games,0,25,4,0,0,1,0,0
+313,theHunter: Call of the Wild,2017,Shooter,Astragon,0.19,0.0,0.0,0.04,0.24,Astragon,0,27,5,0,0,1,0,0
+314,Tony Hawk's Pro Skater 5,2015,Sports,Activision,0.11,0.08,0.0,0.04,0.23,Activision,0,24,5,1,0,0,0,1
+315,Angry Birds: Star Wars,2013,Puzzle,Activision,0.11,0.09,0.0,0.04,0.23,Activision,0,22,4,0,0,1,0,0
+316,Elex,2017,Role-Playing,THQ Nordic,0.03,0.16,0.0,0.04,0.23,THQ Nordic,0,4,1,0,0,0,0,0
+317,RIGS: Mechanized Combat League,2016,Action,Sony Interactive Entertainment,0.11,0.06,0.02,0.04,0.23,Sony Interactive Entertainment,0,30,4,0,0,1,0,0
+318,Transformer: Rise of the Dark Spark,2014,Shooter,Activision,0.08,0.11,0.01,0.04,0.23,Activision,0,35,6,0,0,1,0,0
+319,Dead Island Definitive Collection,2016,Action,Deep Silver,0.09,0.08,0.03,0.03,0.23,Deep Silver,0,33,4,0,0,0,1,0
+320,Metal Gear Survive,2018,Action,Konami Digital Entertainment,0.08,0.06,0.05,0.03,0.23,Konami Digital Entertainment,0,18,3,0,0,0,0,0
+321,Singstar Celebration,2017,Music,Sony Interactive Entertainment,0.04,0.15,0.0,0.03,0.23,Sony Interactive Entertainment,0,20,2,0,0,0,0,0
+322,Dead by Daylight,2017,Action,505 Games,0.11,0.06,0.02,0.04,0.22,505 Games,0,16,3,0,0,0,0,0
+323,Attack on Titan 2,2018,Action,Koei Tecmo,0.09,0.04,0.06,0.03,0.22,Koei Tecmo,0,17,4,1,0,0,0,1
+324,The Wolf Among Us,2014,Adventure,Telltale Games,0.11,0.07,0.0,0.04,0.22,Telltale Games,0,17,4,0,0,0,0,0
+325,Micro Machines: World Series,2017,Racing,Codemasters,0.03,0.16,0.0,0.03,0.22,Codemasters,0,28,4,0,0,1,0,0
+326,Bladestorm: Nightmare,2015,Action,Koei Tecmo,0.11,0.04,0.03,0.03,0.22,Tecmo Koei,0,21,2,0,0,1,0,0
+327,Zombie Army Trilogy,2015,Shooter,Rebellion,0.06,0.13,0.0,0.03,0.22,Rebellion Developments,0,19,3,0,0,0,1,0
+328,Outlast Trinity,2017,Action,Warner Bros. Interactive Entertainment,0.09,0.09,0.0,0.04,0.22,Warner Bros. Interactive Entertainment,0,15,2,0,0,0,0,0
+329,EVE: Valkyrie,2016,Shooter,Sony Interactive Entertainment,0.11,0.06,0.0,0.04,0.21,Sony Interactive Entertainment,0,13,2,0,0,1,0,0
+330,Senran Kagura: Peach Beach Splash,2017,Action,PQube,0.09,0.02,0.08,0.02,0.21,PQube,0,33,5,0,0,1,0,0
+331,Ys VIII: Lacrimosa of Dana,2017,Role-Playing,NIS America,0.08,0.04,0.08,0.02,0.21,NIS America,0,26,5,0,1,1,0,1
+332,Bound By Flame,2014,Action,Focus Home Interactive,0.08,0.09,0.0,0.04,0.21,Focus Home Interactive,0,14,3,0,0,0,0,0
+333,NBA Live 16,2015,Sports,EA Sports,0.13,0.05,0.0,0.04,0.21,EA Sports,0,11,3,1,0,0,0,1
+334,7 Days to Die,2016,Action,Telltale Games,0.09,0.08,0.0,0.03,0.21,Telltale Games,0,13,4,1,0,0,0,1
+335,Dynasty Warriors 8: Empires,2014,Misc,Koei Tecmo,0.07,0.07,0.04,0.03,0.21,Tecmo Koei,0,27,4,1,0,1,0,1
+336,Dragon's Dogma,2017,Role-Playing,Capcom,0.07,0.07,0.03,0.03,0.21,Capcom,0,14,2,0,0,0,0,0
+337,Godzilla (2015),2014,Action,Bandai Namco Entertainment,0.11,0.03,0.03,0.03,0.2,Namco Bandai Games,0,15,2,1,0,0,0,1
+338,Eagle Flight,2016,Adventure,Ubisoft,0.09,0.08,0.0,0.03,0.2,Ubisoft,0,12,2,0,0,0,0,0
+339,Agents of Mayhem,2017,Action,Deep Silver,0.08,0.08,0.0,0.03,0.2,Deep Silver,0,16,3,0,0,0,0,0
+340,MotoGP 14,2014,Racing,Milestone S.r.l.,0.05,0.11,0.0,0.03,0.2,Milestone S.r.l.,0,9,2,1,0,0,0,1
+341,Elite: Dangerous,2017,Simulation,Frontier Developments,0.06,0.1,0.0,0.03,0.19,Frontier Developments,0,16,2,0,0,1,0,0
+342,Singstar: Ultimate Party,2014,Music,Sony Interactive Entertainment,0.0,0.16,0.0,0.03,0.19,Sony Computer Entertainment,0,24,3,0,0,1,1,0
+343,Toukiden Kiwami,2015,Action,Koei Tecmo,0.06,0.07,0.03,0.03,0.19,Tecmo Koei,0,15,2,0,0,0,0,0
+344,Batman: A Telltale Game Series,2016,Adventure,Telltale Games,0.09,0.07,0.0,0.03,0.19,Telltale Games,0,30,5,0,0,1,0,0
+345,The Surge,2017,Action,Koch Media,0.07,0.08,0.01,0.03,0.19,Koch Media,0,9,2,0,0,0,0,0
+346,MotoGP 15,2015,Racing,Milestone S.r.l.,0.0,0.13,0.04,0.02,0.18,Milestone S.r.l.,0,9,2,1,0,0,0,1
+347,Resident Evil: Revelations,2017,Action,Capcom,0.06,0.06,0.04,0.02,0.18,Capcom,0,26,3,0,0,1,0,0
+348,Senran Kagura: Estival Versus,2015,Action,Marvelous Interactive,0.08,0.0,0.09,0.02,0.18,Marvelous Interactive,0,29,4,0,0,1,0,0
+349,Back to the Future: The Game,2015,Adventure,Telltale Games,0.1,0.05,0.0,0.03,0.18,Telltale Games,0,28,6,0,0,1,0,0
+350,The Walking Dead - The Telltale Series: A New Frontier,2017,Adventure,Warner Bros. Interactive Entertainment,0.11,0.04,0.0,0.03,0.17,Warner Bros. Interactive Entertainment,0,54,10,0,0,1,0,0
+351,Resident Evil 6,2016,Shooter,Capcom,0.1,0.0,0.05,0.02,0.17,Capcom,0,15,3,1,0,0,0,1
+352,Final Fantasy XIV: Heavensward,2015,MMO,Square Enix,0.0,0.09,0.06,0.02,0.17,Square Enix,0,30,4,0,0,1,0,0
+353,Final Fantasy XIV: Stormblood,2017,MMO,Square Enix,0.05,0.06,0.04,0.02,0.17,Square Enix,0,29,4,0,0,1,0,0
+354,Guilty Gear Xrd: Sign,2014,Fighting,Arc System Works,0.11,0.0,0.04,0.02,0.17,Arc System Works,0,21,4,0,0,1,0,0
+355,Prototype: Biohazard Bundle,2016,Action,Activision,0.14,0.0,0.0,0.03,0.17,Activision,0,27,3,0,0,1,1,0
+356,BlazBlue Central Fiction,2016,Fighting,PQube,0.1,0.0,0.05,0.02,0.17,PQube,0,24,3,0,0,0,0,0
+357,MXGP 3: The Official Motocross Videogame,2017,Racing,Milestone S.r.l.,0.06,0.08,0.0,0.03,0.17,Milestone,0,40,6,1,0,1,0,1
+358,Ride 2,2016,Racing,Milestone S.r.l.,0.07,0.06,0.01,0.03,0.16,Milestone S.r.l,0,6,2,1,0,0,0,1
+359,Dead Rising 4,2017,Action-Adventure,Capcom,0.08,0.05,0.0,0.03,0.16,Capcom,0,13,3,1,0,0,0,1
+360,Putty Squad,2013,Platform,System 3,0.06,0.07,0.0,0.03,0.16,System 3,0,11,2,0,0,0,0,0
+361,Digimon Story: Cyber Sleuth - Hacker's Memory,2017,Role-Playing,Bandai Namco Entertainment,0.05,0.05,0.04,0.02,0.16,Namco Bandai Games,0,45,7,0,0,1,0,0
+362,Battlezone,2016,Action,Sony Interactive Entertainment,0.09,0.04,0.0,0.03,0.16,Sony Interactive Entertainment,0,10,1,0,0,0,0,0
+363,Naruto Shippuden: Ultimate Ninja Storm Legacy,2017,Fighting,Bandai Namco Entertainment,0.07,0.04,0.03,0.02,0.16,Namco Bandai Games,0,45,6,0,0,1,1,0
+364,Berserk and the Band of the Hawk,2016,Action,Koei Tecmo,0.07,0.02,0.05,0.02,0.16,Tecmo Koei,0,32,7,0,0,0,0,0
+365,BlazBlue: Chrono Phantasma Extend,2015,Fighting,PQube,0.08,0.04,0.02,0.02,0.16,PQube,0,33,4,0,0,1,0,0
+366,Pillars of Eternity,2017,Role-Playing,Paradox Interactive,0.11,0.02,0.0,0.03,0.16,Paradox Interactive,0,19,3,0,0,0,0,0
+367,Valkyria: Azure Revolution,2017,Role-Playing,Deep Silver,0.04,0.03,0.07,0.02,0.16,Deep Silver,0,26,3,0,0,1,0,0
+368,Gravity Rush Remastered,2015,Action-Adventure,Sony Interactive Entertainment,0.02,0.06,0.05,0.02,0.16,Sony Computer Entertainment,0,23,3,0,0,0,1,0
+369,Psycho-Pass: Mandatory Happiness,2016,Visual Novel,NIS America,0.1,0.02,0.0,0.03,0.15,NIS America,0,32,3,0,0,1,0,0
+370,Brothers: A Tale of Two Sons,2015,Adventure,505 Games,0.04,0.09,0.0,0.02,0.15,505 Games,0,28,6,0,0,1,0,0
+371,Warriors Orochi 3,2014,Action,Koei Tecmo,0.04,0.05,0.04,0.02,0.15,Tecmo Koei,0,17,3,1,0,0,0,1
+372,Wasteland 2,2015,Role-Playing,Deep Silver,0.1,0.0,0.03,0.02,0.15,Deep Silver,0,11,2,1,0,0,0,1
+373,Atelier Sophie: The Alchemist of the Mysterious Book,2015,Role-Playing,Koei Tecmo,0.04,0.03,0.07,0.01,0.15,Tecmo Koei,0,52,8,0,0,1,0,0
+374,NASCAR Heat Evolution,2016,Racing,Dusenberry Martin Racing,0.12,0.0,0.0,0.03,0.15,Dusenberry Martin Racing,0,21,3,0,0,0,0,0
+375,Yakuza: Ishin,2014,Adventure,Sega,0.0,0.0,0.15,0.0,0.15,Sega,0,13,2,0,0,1,0,0
+376,Toukiden 2,2016,Action,Koei Tecmo,0.04,0.0,0.1,0.01,0.15,Tecmo Koei,0,10,2,1,0,0,0,1
+377,Song of the Deep,2016,Action,Insomniac Games,0.12,0.0,0.0,0.03,0.15,Insomniac Games,0,16,4,0,0,0,0,0
+378,Super Robot Wars V,2017,Role-Playing,Bandai Namco Entertainment,0.0,0.0,0.15,0.0,0.15,Namco Bandai Games,0,18,4,0,1,0,0,1
+379,Blue Reflection: Maboroshi ni Mau - Shoujo no Ken,2017,Role-Playing,Koei Tecmo,0.07,0.0,0.06,0.02,0.14,Tecmo Koei,0,49,9,0,0,1,0,0
+380,Yonmegami Online: Cyber Dimension Neptune,2017,Role-Playing,Idea Factory International,0.06,0.0,0.07,0.01,0.14,Idea Factory International,0,41,5,0,0,1,0,0
+381,Grand Kingdom,2015,Role-Playing,NIS America,0.08,0.0,0.04,0.02,0.14,NIS America,0,13,2,0,0,0,0,0
+382,Arslan: The Warriors of Legend,2016,Action,Koei Tecmo,0.03,0.04,0.06,0.01,0.14,Tecmo Koei,0,30,5,0,0,1,0,0
+383,Pro Cycling Manager 2016,2016,Sports,Focus Home Interactive,0.0,0.12,0.0,0.02,0.14,Focus Home Interactive,0,24,4,1,0,0,0,1
+384,Shovel Knight,2015,Platform,Yacht Club Games,0.08,0.04,0.0,0.02,0.14,Yacht Club Games,0,13,2,0,0,0,0,0
+385,Adventure Time: Finn & Jake Investigations,2015,Action,Little Orbit,0.07,0.05,0.0,0.02,0.14,Little Orbit,0,42,6,0,0,1,0,0
+386,Guilty Gear Xrd -Revelator-,2016,Fighting,PQube,0.06,0.0,0.07,0.01,0.14,PQube,0,27,4,0,0,1,0,0
+387,We Happy Few,2018,Action-Adventure,Gearbox Software,0.08,0.04,0.0,0.02,0.14,Gearbox Software,0,12,3,0,0,0,0,0
+388,Rocksmith 2014 Edition Remastered,2016,Music,Ubisoft,0.11,0.0,0.0,0.03,0.14,Ubisoft,0,33,4,1,0,0,1,1
+389,The Crew: Wild Run,2015,Racing,Ubisoft,0.0,0.12,0.0,0.02,0.14,Ubisoft,0,18,4,0,0,1,0,0
+390,MXGP 2,2016,Racing,Milestone S.r.l.,0.05,0.06,0.0,0.02,0.14,Milestone S.r.l.,0,6,2,1,0,0,0,1
+391,MotoGP 17,2017,Racing,Koch Media,0.04,0.07,0.0,0.02,0.14,Koch Media,0,9,2,1,0,0,0,1
+392,Fairy Fencer F: Advent Dark Force,2015,Role-Playing,Idea Factory International,0.06,0.0,0.06,0.01,0.14,Idea Factory International,0,33,6,0,0,1,0,0
+393,Samurai Warriors 4-II,2015,Action,Koei Tecmo,0.04,0.02,0.07,0.01,0.13,Tecmo Koei,0,21,3,1,1,1,0,1
+394,The Golf Club,2014,Sports,Ravenscourt,0.09,0.02,0.0,0.02,0.13,Ravenscourt,0,13,3,0,0,0,0,0
+395,Hatsune Miku: Project Diva X,2016,Music,Sega,0.08,0.0,0.04,0.02,0.13,Sega,0,28,5,0,1,1,0,1
+396,NASCAR Heat 2,2017,Racing,505 Games,0.11,0.0,0.0,0.02,0.13,505 Games,0,13,3,1,0,0,0,1
+397,Bulletstorm: Full Clip Edition,2017,Shooter,Gearbox Software,0.05,0.06,0.0,0.02,0.13,Gearbox Software,0,30,4,0,0,1,1,0
+398,Valentino Rossi: The Game,2016,Racing,Bandai Namco Entertainment,0.05,0.05,0.0,0.02,0.13,Namco Bandai Games,0,25,4,0,0,1,0,0
+399,Golf Club 2,2017,Sports,Maximum Games,0.05,0.06,0.0,0.02,0.13,Maximum Games,0,11,3,1,0,0,0,1
+400,Akiba's Trip 2,2014,Action,Acquire,0.09,0.0,0.02,0.02,0.13,Acquire,0,14,3,1,0,0,0,1
+401,Rugby 15,2015,Sports,Big Ben Interactive,0.05,0.06,0.0,0.02,0.13,Bigben Interactive,0,8,2,1,0,0,0,1
+402,Utawarerumono: Futari no Hakuoro,2016,Visual Novel,Atlus,0.05,0.0,0.07,0.01,0.13,Atlus,0,32,4,0,0,1,0,0
+403,The Legend of Heroes: Trails of Cold Steel III,2017,Role-Playing,Nihon Falcom Corporation,0.0,0.0,0.13,0.0,0.13,Nihon Falcom Corporation,0,46,9,0,1,1,0,1
+404,Utawarerumono: Itsuwari no Kamen,2015,Adventure,Deep Silver,0.05,0.0,0.07,0.01,0.13,Deep Silver,0,32,4,0,0,1,0,0
+405,The Inpatient,2018,Action,Sony Interactive Entertainment,0.06,0.05,0.0,0.02,0.13,Sony Interactive Entertainment,0,13,2,0,0,0,0,0
+406,Don Bradman Cricket 14,2015,Sports,Tru Blu Entertainment,0.01,0.09,0.0,0.02,0.13,Tru Blu Entertainment,0,22,4,1,0,0,0,1
+407,Sword Art Online: Hollow Fragment,2015,Role-Playing,Bandai Namco Entertainment,0.0,0.11,0.0,0.02,0.12,Namco Bandai Games,0,33,5,0,0,1,0,0
+408,Teenage Mutant Ninja Turtles: Mutants in Manhattan,2016,Action,Activision,0.07,0.03,0.0,0.02,0.12,Activision,0,50,7,0,0,1,0,0
+409,Job Simulator,2017,Simulation,Sony Interactive Entertainment,0.1,0.0,0.0,0.02,0.12,Sony Interactive Entertainment,0,13,2,0,0,0,0,0
+410,Portal Knights,2017,Role-Playing,505 Games,0.02,0.05,0.03,0.01,0.12,505 Games,0,14,2,0,0,0,0,0
+411,Samurai Warriors 4: Empires,2015,Action,Koei Tecmo,0.03,0.01,0.07,0.01,0.12,Tecmo Koei,0,27,4,1,0,1,0,1
+412,Danganronpa 1o2 Reload,2017,Adventure,NIS America,0.08,0.0,0.02,0.02,0.12,NIS America,0,22,3,1,0,0,0,1
+413,God Eater 2: Rage Burst,2015,Role-Playing,Bandai Namco Entertainment,0.0,0.01,0.11,0.0,0.12,Namco Bandai Games,0,23,5,1,0,1,0,1
+414,America's Greatest Game Shows: Wheel of Fortune & Jeopardy!,2017,Misc,Ubisoft,0.1,0.0,0.0,0.02,0.12,Ubisoft,0,59,9,0,0,1,0,0
+415,Marvel's Guardians of the Galaxy: The Telltale Series,2017,Adventure,Warner Bros. Interactive Entertainment,0.06,0.04,0.0,0.02,0.12,Warner Bros. Interactive Entertainment,0,53,8,0,0,1,0,0
+416,Digimon Story: Cyber Sleuth,2016,Role-Playing,Bandai Namco Entertainment,0.0,0.1,0.0,0.02,0.11,Namco Bandai Games,0,27,4,0,0,1,0,0
+417,Constructor HD,2017,Strategy,System 3,0.09,0.0,0.0,0.02,0.11,System 3,0,14,2,0,0,0,1,0
+418,Minecraft: Story Mode - Season Two,2017,Adventure,Telltale Games,0.09,0.0,0.0,0.02,0.11,Telltale Games,0,34,6,0,0,1,0,0
+419,Darksiders: Warmastered Edition,2016,Action-Adventure,THQ Nordic,0.07,0.02,0.0,0.02,0.11,THQ Nordic,0,31,3,0,0,1,1,0
+420,Mighty No. 9,2016,Platform,Deep Silver,0.09,0.0,0.0,0.02,0.11,Deep Silver,0,12,3,1,0,0,0,1
+421,The Invisible Hours,2017,Adventure,GameTrust,0.09,0.0,0.0,0.02,0.11,GameTrust,0,19,3,0,0,0,0,0
+422,Monster Energy Supercross - The Official Videogame,2018,Racing,Milestone S.r.l.,0.08,0.01,0.0,0.02,0.11,Milestone S.r.l.,0,50,7,0,0,1,0,0
+423,The Idolmaster: Platinum Stars,2016,Simulation,Bandai Namco Entertainment,0.0,0.0,0.11,0.0,0.11,Namco Bandai Games,0,30,4,0,0,1,0,0
+424,The Witch and the Hundred Knight,2015,Role-Playing,NIS America,0.03,0.01,0.06,0.01,0.11,NIS America,0,32,6,0,0,0,0,0
+425,SD Gundam G Generation Genesis,2016,Strategy,Bandai Namco Entertainment,0.0,0.0,0.11,0.0,0.11,Namco Bandai Games,0,30,5,0,0,0,0,0
+426,Rime,2017,Adventure,Grey Box,0.02,0.07,0.0,0.02,0.11,Grey Box,0,4,1,0,0,0,0,0
+427,Super Robot Wars OG: The Moon Dwellers,2016,Misc,Bandai Namco Entertainment,0.0,0.0,0.11,0.0,0.11,Namco Bandai Games,0,38,7,0,0,1,0,0
+428,Gundam Breaker 3,2016,Action,Bandai Namco Entertainment,0.0,0.0,0.11,0.0,0.11,Namco Bandai Games,0,16,3,1,0,0,0,1
+429,Earth Defense Force 2025.1: The Shadow of New Despair,2015,Shooter,D3Publisher,0.0,0.0,0.11,0.0,0.11,D3Publisher,0,53,9,1,0,1,0,1
+430,Shadow Warrior (2013),2014,Shooter,Devolver Digital,0.0,0.09,0.0,0.02,0.11,Devolver Digital,0,21,3,1,0,0,0,1
+431,Assassin's Creed Chronicles,2016,Action,Ubisoft,0.02,0.05,0.02,0.01,0.11,Ubisoft,0,27,3,0,0,0,0,0
+432,Mega Man Legacy Collection,2016,Platform,Capcom,0.09,0.0,0.0,0.02,0.11,Capcom,0,26,4,0,0,0,1,0
+433,Pac-Man Championship Edition 2 + Arcade Game Series,2017,Action,Bandai Namco Entertainment,0.08,0.0,0.0,0.02,0.1,Namco Bandai Games,0,51,8,1,0,1,1,1
+434,Tokyo Xanadu eX+,2016,Role-Playing,Nihon Falcom Corporation,0.05,0.0,0.05,0.01,0.1,Nihon Falcom Corporation,0,16,3,0,0,0,0,0
+435,Stardew Valley,2017,Simulation,505 Games,0.04,0.04,0.0,0.02,0.1,505 Games,0,14,2,0,0,0,0,0
+436,Romance of the Three Kingdoms 13,2015,Action,Koei Tecmo,0.03,0.0,0.06,0.01,0.1,Tecmo Koei,0,32,6,1,0,0,0,1
+437,Musou Stars,2017,Action,Koei Tecmo,0.03,0.0,0.06,0.01,0.1,Tecmo Koei,0,11,2,0,0,0,0,0
+438,Mega Man Legacy Collection 2,2017,Action,Capcom,0.06,0.0,0.02,0.01,0.1,Capcom,0,28,5,1,0,0,1,1
+439,Final Fantasy XIV Online Complete Edition,2017,MMO,Square Enix,0.07,0.0,0.02,0.02,0.1,Square Enix,0,41,6,0,0,0,1,0
+440,Devil May Cry 4,2015,Action,Capcom,0.01,0.0,0.09,0.0,0.1,Capcom,0,15,4,1,0,0,0,1
+441,Puyo Puyo Tetris,2014,Puzzle,Sega,0.05,0.03,0.0,0.02,0.1,Sega,0,16,3,0,0,0,0,0
+442,Natural Doctrine,2014,Role-Playing,NIS America,0.05,0.02,0.02,0.01,0.1,NIS America,0,16,2,0,0,0,0,0
+443,Sudden Strike 4,2017,Strategy,Kalypso Media,0.05,0.03,0.01,0.02,0.1,Kalypso Media,0,15,3,1,0,0,0,1
+444,Accel World vs. Sword Art Online: Millennium Twilight,2017,Action,Bandai Namco Entertainment,0.0,0.03,0.06,0.01,0.1,Namco Bandai Games,0,53,8,0,0,1,0,0
+445,Wolfenstein The Two Pack,2017,Shooter,Bethesda Softworks,0.08,0.0,0.0,0.02,0.1,Bethesda Softworks,0,24,4,0,0,0,0,0
+446,Guilty Gear Xrd REV 2,2017,Fighting,PQube,0.04,0.01,0.03,0.01,0.1,PQube,0,21,5,1,0,0,0,1
+448,Let's Sing 2016,2015,Music,Ravenscourt,0.08,0.0,0.0,0.02,0.1,Ravenscourt,0,15,3,1,0,0,0,1
+449,Resident Evil 4 HD,2016,Action-Adventure,Capcom,0.07,0.0,0.01,0.02,0.1,Capcom,0,18,4,1,0,0,1,1
+450,Nights of Azure 2,2017,Action,Koei Tecmo,0.04,0.0,0.04,0.01,0.09,Tecmo Koei,0,17,4,1,0,0,0,1
+451,The Technomancer,2016,Role-Playing,Focus Home Interactive,0.04,0.04,0.0,0.02,0.09,Focus Home Interactive,0,16,2,0,0,0,0,0
+452,Nights of Azure,2015,Action,Koei Tecmo,0.04,0.04,0.0,0.02,0.09,Tecmo Koei,0,15,3,0,0,0,0,0
+453,Taiko no Tatsujin: Drum Session!,2017,Music,Bandai Namco Entertainment,0.0,0.0,0.09,0.0,0.09,Namco Bandai Games,0,32,5,0,0,1,0,0
+454,Nobunaga's Ambition: Sphere of Influence - Sengoku Risshiden,2016,Strategy,Koei Tecmo,0.03,0.0,0.06,0.01,0.09,Tecmo Koei,0,60,8,0,0,1,0,0
+455,Grand Ages: Medieval,2015,Strategy,Kalypso Media,0.0,0.05,0.03,0.01,0.09,Kalypso Media,0,20,3,0,0,1,0,0
+456,Rugby League Live 4,2017,Sports,Tru Blu Entertainment,0.0,0.08,0.0,0.01,0.09,Tru Blu Entertainment,0,19,4,1,0,0,0,1
+457,Toy Soldiers: War Chest,2015,Action,Ubisoft,0.07,0.0,0.0,0.02,0.09,Ubisoft,0,23,4,0,0,1,0,0
+458,God Eater Resurrection,2015,Action,Bandai Namco Entertainment,0.0,0.0,0.09,0.0,0.09,Namco Bandai Games,0,22,3,0,0,0,0,0
+459,Paragon,2016,Action,Sony Interactive Entertainment,0.07,0.0,0.0,0.02,0.09,Sony Interactive Entertainment,0,7,1,0,0,0,0,0
+460,Summon Night 6: Lost Borders,2016,Role-Playing,Gaijinworks,0.03,0.0,0.05,0.01,0.09,Gaijinworks,0,28,5,1,0,1,0,1
+461,Black Rose Valkyrie,2016,Role-Playing,Idea Factory International,0.04,0.0,0.04,0.01,0.09,Idea Factory International,0,19,3,0,0,0,0,0
+462,Duke Nukem 3D: 20th Anniversary World Tour,2016,Shooter,Gearbox Software,0.07,0.0,0.0,0.02,0.09,Gearbox Software,0,42,7,1,0,1,1,1
+463,ATV Drift & Tricks,2017,Racing,Funbox Media,0.07,0.0,0.0,0.02,0.09,Funbox Media,0,18,4,0,0,0,0,0
+464,Yoru no Nai Kuni,2015,Role-Playing,Koei Tecmo,0.0,0.0,0.09,0.0,0.09,Tecmo Koei,0,16,4,0,0,0,0,0
+465,Lara Croft and the Temple of Osiris,2014,Action,Square Enix,0.0,0.07,0.0,0.01,0.09,Square Enix,0,35,7,0,0,0,0,0
+467,Ghostbusters (2016),2016,Action,Activision,0.07,0.0,0.0,0.02,0.08,Activision,0,19,2,1,0,0,0,1
+468,Agatha Christie's The ABC Murders,2016,Adventure,Microids,0.05,0.02,0.0,0.02,0.08,Microids,0,33,5,0,0,0,0,0
+469,Shantae: Half-Genie Hero,2016,Platform,Xseed Games,0.06,0.0,0.01,0.01,0.08,Xseed Games,0,24,3,0,0,1,0,0
+470,Earth Defense Force 4.1: The Shadow of New Despair,2015,Shooter,PQube,0.05,0.02,0.0,0.01,0.08,PQube,0,50,9,1,0,1,0,1
+471,The Sexy Brutale,2017,Adventure,Badland Studio,0.05,0.02,0.0,0.01,0.08,Badland Studio,0,16,3,0,0,0,0,0
+472,Legend of Kay,2015,Action,THQ Nordic,0.03,0.03,0.0,0.01,0.08,Nordic Games,0,13,3,0,0,0,0,0
+473,Hasbro Family Fun Pack Conquest Edition,2016,Misc,Ubisoft,0.07,0.0,0.0,0.02,0.08,Ubisoft,0,39,6,0,0,0,1,0
+474,Loading Human,2016,Adventure,Maximum Games,0.05,0.02,0.0,0.01,0.08,Maximum Games,0,13,2,0,0,0,0,0
+475,Rapala Fishing Pro Series,2017,Simulation,GameMill Entertainment,0.06,0.0,0.0,0.02,0.08,GameMill,0,25,4,0,0,0,0,0
+476,Atelier Firis: The Alchemist of the Mysterious Journey,2016,Role-Playing,Koei Tecmo,0.02,0.0,0.05,0.01,0.08,Tecmo Koei,0,54,8,0,0,1,0,0
+477,Dead Rising,2016,Action,Capcom,0.04,0.0,0.02,0.01,0.08,Capcom,0,11,2,0,0,0,0,0
+478,Assetto Corsa,2016,Racing,505 Games,0.0,0.06,0.01,0.01,0.08,505 Games,0,13,2,0,0,0,0,0
+479,Akiba's Beat,2016,Action,PQube,0.05,0.0,0.01,0.01,0.08,PQube,0,12,2,0,0,0,0,0
+480,WRC 6,2016,Racing,PQube,0.03,0.02,0.01,0.01,0.08,PQube,0,5,2,1,0,0,0,1
+481,God Wars: Future Past,2017,Role-Playing,NIS America,0.03,0.01,0.02,0.01,0.07,NIS America,0,21,4,0,0,1,0,0
+482,Resident Evil 5 HD,2016,Action,Capcom,0.05,0.0,0.01,0.01,0.07,Capcom,0,18,4,1,0,0,1,1
+483,The Witch and the Hundred Knights 2,2017,Role-Playing,Nippon Ichi Software,0.03,0.0,0.03,0.01,0.07,Nippon Ichi Software,0,35,7,1,0,0,0,1
+484,Samurai Warriors: Sanada Maru,2016,Action,Koei Tecmo,0.02,0.0,0.05,0.01,0.07,Tecmo Koei,0,29,4,0,0,1,0,0
+485,Project Setsuna,2016,Role-Playing,Square Enix,0.0,0.0,0.07,0.0,0.07,Square Enix,0,15,2,0,0,0,0,0
+486,Has-Been Heroes,2017,Action,GameTrust,0.06,0.0,0.0,0.01,0.07,GameTrust,0,15,2,0,0,1,0,0
+487,Fortune Street: Dragon Quest & Final Fantasy 30th Anniversary,2017,Misc,Square Enix,0.0,0.0,0.07,0.0,0.07,Square Enix,0,61,9,1,0,1,1,1
+488,Styx: Shards of Darknes,2017,Action,Focus Home Interactive,0.06,0.0,0.0,0.01,0.07,Focus Home Interactive,0,23,4,0,0,1,0,0
+489,Dead Rising 2,2016,Action,Capcom,0.04,0.0,0.02,0.01,0.07,Capcom,0,13,3,1,0,0,0,1
+490,The Book of Unwritten Tales 2,2015,Adventure,THQ Nordic,0.0,0.06,0.0,0.01,0.07,Nordic Games,0,29,6,1,0,0,0,1
+491,Touhou Genso Rondo: Bullet Ballet,2016,Shooter,NIS America,0.06,0.0,0.0,0.01,0.07,NIS America,0,33,5,0,0,1,0,0
+492,The Walking Dead: A Telltale Series Collection,2017,Adventure,Warner Bros. Interactive Entertainment,0.06,0.0,0.0,0.01,0.07,Warner Bros. Interactive Entertainment,0,46,7,0,0,1,1,0
+493,The Silver Case,2017,Visual Novel,NIS America,0.05,0.0,0.01,0.01,0.07,NIS America,0,15,3,0,0,0,0,0
+494,Hunting Simulator,2017,Shooter,Big Ben Interactive,0.06,0.0,0.0,0.01,0.07,Bigben Interactive,0,17,2,0,0,0,0,0
+495,WRC 7,2017,Racing,Big Ben Interactive,0.06,0.0,0.0,0.01,0.07,Bigben Interactive,0,5,2,1,0,0,0,1
+496,Kamen Rider: Battride War Genesis,2016,Action,Bandai Namco Entertainment,0.0,0.0,0.07,0.0,0.07,Namco Bandai Games,0,33,5,0,0,1,0,0
+497,Le Tour de France 2017,2017,Simulation,Focus Home Interactive,0.0,0.06,0.0,0.01,0.07,Focus Home Interactive,0,22,5,1,0,0,0,1
+498,City Shrouded in Shadow,2017,Action-Adventure,Bandai Namco Entertainment,0.0,0.0,0.07,0.0,0.07,Namco Bandai Games,0,23,4,0,0,0,0,0
+499,SG/ZH: School Girl/Zombie Hunter,2017,Action,Aksys Games,0.04,0.0,0.02,0.01,0.07,Aksys Games,0,32,4,0,0,1,0,0
+500,Broken Sword 5: The Serpent's Curse,2015,Adventure,Revolution Software,0.0,0.06,0.0,0.01,0.07,Revolution Software,0,35,6,1,0,1,0,1
+501,Terraria,2014,Action,505 Games,0.0,0.05,0.01,0.01,0.07,505 Games,0,8,1,0,0,0,0,0
+502,Warhammer: The End Times - Vermintide,2016,Action,Games Workshop,0.03,0.03,0.0,0.01,0.07,Games Workshop,0,37,6,0,0,1,0,0
+503,Batman: The Enemy Within,2017,Adventure,Telltale Games,0.05,0.0,0.0,0.01,0.07,Telltale Games,0,24,4,0,0,1,0,0
+504,Atari Flashback Classics: Volume 1,2016,Misc,Atari,0.05,0.0,0.0,0.01,0.07,Atari,0,34,5,1,0,1,0,1
+505,Legend of Kay Anniversary,2015,Action,THQ Nordic,0.0,0.06,0.0,0.01,0.07,Nordic Games,0,25,4,0,0,0,1,0
+506,Steins;Gate 0,2015,Adventure,PQube,0.0,0.0,0.07,0.0,0.07,PQube,0,13,2,1,0,0,0,1
+507,ZombiU,2016,Action,Ubisoft,0.0,0.04,0.01,0.01,0.07,Ubisoft,0,6,1,0,0,0,0,0
+508,Risen 3: Titan Lords,2015,Role-Playing,Deep Silver,0.0,0.06,0.0,0.01,0.07,Deep Silver,0,20,4,1,0,1,0,1
+509,Mark McMorris Infinite Air,2016,Sports,Maximum Games,0.05,0.0,0.0,0.01,0.06,Maximum Games,0,26,4,0,0,0,0,0
+510,Dead or Alive Xtreme 3: Fortune,2016,Sports,Koei Tecmo,0.0,0.0,0.06,0.0,0.06,Tecmo Koei,0,31,6,1,0,1,0,1
+511,Birthdays the Beginning,2017,Misc,NIS America,0.05,0.0,0.0,0.01,0.06,NIS America,0,23,3,0,0,0,1,0
+512,Rugby 18,2017,Sports,Koch Media,0.05,0.0,0.0,0.01,0.06,Koch Media,0,8,2,1,0,0,0,1
+513,The Binding of Isaac,2017,Misc,Nicalis,0.05,0.0,0.0,0.01,0.06,Nicalis,0,20,4,0,0,0,0,0
+514,Sherlock Holmes: The Devil's Daughter,2016,Adventure,Big Ben Interactive,0.05,0.0,0.0,0.01,0.06,Bigben Interactive,0,37,5,0,0,1,0,0
+515,Atelier Liddy and Soeur: Alchemists of the Mysterious Painting,2017,Role-Playing,Koei Tecmo,0.03,0.0,0.03,0.01,0.06,Tecmo Koei,0,62,9,0,0,1,0,0
+516,MX vs. ATV Supercross Encore,2015,Sports,THQ Nordic,0.0,0.05,0.0,0.01,0.06,Nordic Games,0,28,5,0,0,0,0,0
+517,MX vs ATV Supercross Encore 2017 Track Edition,2017,Racing,THQ Nordic,0.05,0.0,0.0,0.01,0.06,THQ Nordic,0,46,8,1,0,0,1,1
+518,Sword Art Online: Game Director's Edition,2015,Role-Playing,Bandai Namco Entertainment,0.0,0.0,0.06,0.0,0.06,Namco Bandai Games,0,41,6,0,0,1,1,0
+519,Deformers,2017,Action,Ready at Dawn,0.05,0.0,0.0,0.01,0.06,Ready at Dawn,0,9,1,0,0,0,0,0
+520,Nobunaga no Yabou: Souzou,2014,Strategy,Koei Tecmo,0.0,0.0,0.06,0.0,0.06,Tecmo Koei,0,25,4,0,0,1,0,0
+521,Dragon Quest X: All in One Package,2017,Role-Playing,Square Enix,0.0,0.0,0.06,0.0,0.06,Square Enix,0,34,7,0,1,1,0,1
+522,Yomawari: Midnight Shadows,2017,Action,NIS America,0.02,0.0,0.04,0.0,0.06,NIS America,0,26,3,0,0,1,0,0
+523,Game of Thrones (Telltale),2015,Adventure,Telltale Games,0.05,0.0,0.0,0.01,0.06,Telltale Games,0,26,4,0,0,0,0,0
+524,Atari Flashback Classics: Volume 2,2016,Misc,Atari,0.05,0.0,0.0,0.01,0.06,Atari,0,34,5,1,0,1,0,1
+525,Outcast: Second Contact,2017,Adventure,Maximum Games,0.05,0.0,0.0,0.01,0.06,Maximum Games,0,23,3,0,0,1,0,0
+526,Cartoon Network Battle Crashers,2016,Action,Maximum Games,0.05,0.0,0.0,0.01,0.06,Maximum Games,0,31,4,0,0,0,0,0
+527,Handball 16,2015,Sports,Big Ben Interactive,0.0,0.05,0.0,0.01,0.06,Bigben Interactive,0,11,2,1,0,0,0,1
+528,Extinction,2018,Action,Maximum Games,0.05,0.0,0.0,0.01,0.06,Maximum Games,0,10,1,0,0,0,0,0
+529,Rugby World Cup 2015,2015,Sports,Big Ben Interactive,0.0,0.05,0.0,0.01,0.06,Big Ben Interactive,0,20,4,1,0,0,0,1
+530,Exist Archive: The Other Side of the Sky,2015,Role-Playing,Aksys Games,0.02,0.0,0.03,0.0,0.06,Aksys Games,0,40,8,0,0,1,0,0
+531,King's Quest: The Complete Collection,2016,Adventure,Activision,0.05,0.0,0.0,0.01,0.06,Activision,0,37,5,0,0,1,1,0
+532,Sine Mora,2017,Action,THQ Nordic,0.03,0.01,0.0,0.01,0.06,THQ Nordic,0,9,2,0,0,0,0,0
+533,Aven Colony,2017,Strategy,Sold Out,0.04,0.01,0.0,0.01,0.06,Sold Out,0,11,2,0,0,0,0,0
+534,Battle Chasers: Nightwar,2017,Role-Playing,THQ Nordic,0.03,0.02,0.0,0.01,0.06,THQ Nordic,0,24,3,0,0,1,0,0
+535,WRC 5: FIA World Rally Championship,2015,Racing,Big Ben Interactive,0.0,0.05,0.0,0.01,0.06,Bigben Interactive,0,35,6,1,0,1,0,1
+536,Black Mirror,2017,Adventure,THQ Nordic,0.04,0.0,0.0,0.01,0.05,THQ Nordic,0,12,2,0,0,0,0,0
+537,Touhou Genso Wanderer,2017,Action,NIS America,0.04,0.0,0.0,0.01,0.05,NIS America,0,21,3,0,0,0,0,0
+538,Arcania: Gothic 4,2015,Role-Playing,THQ Nordic,0.04,0.0,0.0,0.01,0.05,Nordic Games,0,17,3,1,0,1,0,1
+539,Starblood Arena VR,2017,Shooter,Sony Interactive Entertainment,0.04,0.0,0.0,0.01,0.05,Sony Interactive Entertainment,0,18,3,0,0,0,0,0
+540,Hellblade,2018,Action-Adventure,505 Games,0.03,0.01,0.0,0.01,0.05,505 Games,0,9,1,0,0,0,0,0
+541,Bubsy: The Woolies Strike Back,2017,Platform,Accolade,0.04,0.0,0.0,0.01,0.05,Accolade,0,30,5,0,0,1,0,0
+542,Nitroplus Blasterz: Heroines Infinite Duel,2015,Fighting,Marvelous Interactive,0.01,0.01,0.03,0.0,0.05,Marvelous Interactive,0,42,5,0,0,1,0,0
+543,Nobunaga's Ambition: Creation,2014,Strategy,Koei Tecmo,0.04,0.0,0.0,0.01,0.05,Tecmo Koei,0,29,3,0,0,1,0,0
+544,Child of Light,2014,Role-Playing,Ubisoft,0.0,0.01,0.04,0.0,0.05,Ubisoft,0,14,3,0,0,0,0,0
+545,Phantasy Star Online 2 Episode 4: Deluxe Package,2017,Role-Playing,Sega,0.0,0.0,0.05,0.0,0.05,Sega,0,48,8,1,0,1,1,1
+546,Saints Row: Gat out of Hell,2015,Action,Deep Silver,0.0,0.04,0.0,0.01,0.05,Deep Silver,0,27,6,0,0,1,0,0
+547,Werewolves Within,2016,Misc,Ubisoft,0.04,0.0,0.0,0.01,0.05,Ubisoft,0,17,2,0,0,0,0,0
+548,Demon Gaze 2,2017,Role-Playing,NIS America,0.04,0.0,0.0,0.01,0.05,NIS America,0,12,3,1,0,0,0,1
+549,Real Farm,2017,Simulation,Soedesco,0.04,0.0,0.0,0.01,0.05,Soedesco,0,9,2,0,0,0,0,0
+550,Worms: WMD,2016,Strategy,Team17 Digital Ltd,0.02,0.02,0.0,0.01,0.05,Team17 Digital Ltd,0,10,2,0,0,1,0,0
+551,Syberia III,2017,Adventure,Microids,0.04,0.0,0.0,0.01,0.05,Microids,0,11,2,0,1,0,0,1
+552,Sengoku Basara: Sanada Yukimura-Den,2016,Action,Capcom,0.0,0.0,0.05,0.0,0.05,Capcom,0,35,4,0,0,1,0,0
+553,Sengoku Basara 4: Sumeragi,2015,Action,Capcom,0.0,0.0,0.05,0.0,0.05,Capcom,0,26,4,1,0,1,0,1
+554,Sébastien Loeb Rally Evo,2016,Racing,Milestone S.r.l.,0.0,0.04,0.0,0.01,0.05,Milestone S.r.l,0,24,4,0,0,0,0,0
+555,Don't Starve,2018,Adventure,505 Games,0.04,0.0,0.0,0.01,0.05,505 Games,0,12,2,0,0,0,0,0
+556,Monster Jam: Crush It,2016,Racing,GameMill Entertainment,0.04,0.0,0.0,0.01,0.05,GameMill,0,21,4,0,0,1,0,0
+557,Prison Architect,2016,Simulation,Introversion Software,0.02,0.02,0.0,0.01,0.05,Introversion Software,0,16,2,0,0,0,0,0
+558,Assault Suit Leynos,2016,Shooter,Rising Star Games,0.04,0.0,0.0,0.01,0.05,Rising Star Games,0,19,3,0,0,0,0,0
+559,Tokyo Twilight Ghost Hunters Daybreak: Special Gigs,2016,Adventure,NIS America,0.04,0.0,0.0,0.01,0.05,NIS America,0,51,7,0,0,1,0,0
+560,Overcooked,2016,Action,Sold Out,0.04,0.0,0.0,0.01,0.05,Sold Out,0,10,1,0,0,0,0,0
+561,Ben 10 (2017),2017,Action,Outright Games,0.04,0.0,0.0,0.01,0.05,Outright Games,0,13,3,1,0,0,0,1
+562,Dead Alliance,2017,Shooter,Maximum Games,0.04,0.0,0.0,0.01,0.04,Maximum Games,0,13,2,0,0,0,0,0
+563,Deer Hunter Reloaded,2017,Shooter,Maximum Games,0.04,0.0,0.0,0.01,0.04,Maximum Games,0,20,3,0,0,0,0,0
+564,That's You,2017,Party,Sony Interactive Entertainment,0.04,0.0,0.0,0.01,0.04,Sony Interactive Entertainment,0,10,2,0,0,0,0,0
+565,Raid: World War II,2017,Shooter,505 Games,0.04,0.0,0.0,0.01,0.04,505 Games,0,18,4,0,1,1,0,1
+566,Hyperdimension Neptunia Victory II,2015,Role-Playing,Idea Factory International,0.0,0.0,0.04,0.0,0.04,Idea Factory International,0,34,4,0,1,0,0,1
+567,Zero Escape The Nonary Games,2017,Adventure,Aksys Games,0.03,0.0,0.01,0.01,0.04,Aksys Games,0,28,5,0,0,0,0,0
+568,Rugby Challenge 3,2016,Sports,Alternative Software,0.0,0.04,0.0,0.01,0.04,Alternative Software,0,17,3,1,0,0,0,1
+569,Vikings: Wolves of Midgard,2017,Action,Kalypso Media,0.03,0.01,0.0,0.01,0.04,Kalypso Media,0,26,4,0,0,1,0,0
+570,INSIDE / LIMBO Double Pack,2017,Platform,505 Games,0.04,0.0,0.0,0.01,0.04,505 Games,0,26,5,0,0,0,0,0
+571,The Talos Principle,2015,Puzzle,Nighthawk Interactive,0.0,0.04,0.0,0.01,0.04,Nighthawk Interactive,0,19,3,0,0,0,0,0
+572,Megadimension Neptunia VIIR,2017,Role-Playing,Compile Heart,0.01,0.0,0.03,0.0,0.04,Compile Heart,0,27,3,0,0,0,0,0
+573,R.B.I. Baseball 2016,2016,Sports,MLB.com,0.04,0.0,0.0,0.01,0.04,MLB.com,0,20,3,1,0,0,0,1
+574,Pure Farming 2018,2018,Simulation,Techland,0.02,0.01,0.0,0.01,0.04,Techland,0,17,3,1,0,0,0,1
+575,Air Conflicts: Secret Wars,2016,Simulation,Nighthawk Interactive,0.03,0.0,0.0,0.01,0.04,Nighthawk Interactive,0,26,4,0,0,1,0,0
+576,Anima - Gate of Memories,2016,Action,Avanquest,0.01,0.02,0.0,0.01,0.04,Avanquest,0,24,5,0,0,1,0,0
+577,Axiom Verge,2017,Action,Badland Studio,0.03,0.0,0.0,0.01,0.04,Badland Studio,0,11,2,0,0,0,0,0
+578,Unbox: Newbie's Adventure,2017,Action,Merge Games,0.03,0.0,0.0,0.01,0.04,Merge Games,0,25,3,0,0,1,0,0
+579,Here They Lie,2016,Adventure,Sony Interactive Entertainment,0.0,0.03,0.0,0.01,0.04,Sony Interactive Entertainment,0,13,3,0,0,0,0,0
+580,Under Night In-Birth Exe:Latest,2017,Fighting,Arc System Works,0.01,0.0,0.03,0.0,0.04,Arc System Works,0,31,4,0,0,1,0,0
+581,Aragami,2016,Action,Maximum Games,0.03,0.0,0.0,0.01,0.04,Maximum Games,0,7,1,0,0,0,0,0
+582,Yonder: The Cloud Catcher Chronicles,2017,Action,CokeM Interactive,0.03,0.0,0.0,0.01,0.04,CokeM Interactive,0,36,5,0,0,1,0,0
+583,Assassin's Creed Chronicles: China,2015,Action-Adventure,Ubisoft,0.0,0.03,0.0,0.01,0.04,Ubisoft,0,34,4,0,0,1,0,0
+584,JoJo's Bizarre Adventure: Eyes of Heaven,2015,Fighting,Bandai Namco Entertainment,0.0,0.0,0.04,0.0,0.04,Namco Bandai Games,0,40,6,0,0,1,0,0
+585,Dungeons 3,2017,Strategy,Kalypso Media,0.03,0.0,0.0,0.01,0.04,Kalypso Media,0,10,2,1,0,0,0,1
+586,Tour de France 2014,2014,Sports,Focus Home Interactive,0.0,0.03,0.0,0.01,0.04,Focus Home Interactive,0,19,4,1,0,0,0,1
+587,Danganronpa Another Episode: Ultra Despair Girls,2017,Shooter,NIS America,0.03,0.0,0.01,0.01,0.04,NIS America,0,48,6,0,0,1,0,0
+588,Aegis of Earth: Protonovus Assault,2016,Action,PQube,0.03,0.01,0.0,0.01,0.04,PQube,0,34,5,0,0,1,0,0
+589,Just Sing,2016,Music,Ubisoft,0.03,0.0,0.0,0.01,0.04,Ubisoft,0,9,2,0,0,0,0,0
+590,Wonder Boy: The Dragon's Trap (Remake),2018,Platform,Nicalis,0.03,0.0,0.0,0.01,0.04,Nicalis,0,38,6,0,0,1,0,0
+591,Lumo,2016,Puzzle,Rising Star Games,0.03,0.0,0.0,0.01,0.04,Rising Star Games,0,4,1,0,0,0,0,0
+592,ABZU,2017,Adventure,505 Games,0.03,0.0,0.0,0.01,0.04,505 Games,0,4,1,0,0,0,0,0
+593,Shadow Tactics: Blades of the Shogun,2017,Strategy,Kalypso Media,0.02,0.01,0.0,0.01,0.04,Kalypso Media,0,36,6,0,0,1,0,0
+594,Darkest Dungeon,2018,Role-Playing,Merge Games,0.02,0.0,0.01,0.01,0.04,Merge Games,0,15,2,0,0,0,0,0
+595,R.B.I. Baseball 2017,2017,Sports,MLB.com,0.03,0.0,0.0,0.01,0.04,MLB.com,0,20,3,1,0,0,0,1
+596,Punch Line,2015,Adventure,5pb,0.03,0.0,0.0,0.01,0.04,5pb,0,10,2,0,0,0,0,0
+597,VR Karts,2017,Racing,Perp Games,0.03,0.0,0.0,0.01,0.04,Perp Games,0,8,2,0,0,0,0,0
+598,Resident Evil: Umbrella Corps,2016,Shooter,Capcom,0.0,0.0,0.04,0.0,0.04,Capcom,0,29,4,0,0,1,0,0
+599,Marvel Pinball: Epic Collection Volume 1,2016,Puzzle,Nighthawk Interactive,0.03,0.0,0.0,0.01,0.04,Nighthawk Interactive,0,40,6,1,0,1,1,1
+600,God Eater Off Shot: Lindow-hen Twin Pack & Animation Vol. 2,2015,Misc,Bandai Namco Entertainment,0.0,0.0,0.04,0.0,0.04,Namco Bandai Games,0,59,11,1,0,1,0,1
+601,Infamous: First Light,2014,Action,Sony Interactive Entertainment,0.0,0.03,0.0,0.0,0.03,Sony Computer Entertainment,0,21,3,0,0,1,0,0
+602,Raiden V,2017,Action,UFO Interactive,0.02,0.0,0.0,0.01,0.03,UFO Interactive,0,8,2,0,1,0,0,1
+603,The Peanuts Movie: Snoopy's Grand Adventure,2015,Platform,Activision,0.0,0.03,0.0,0.0,0.03,Activision,0,43,6,0,0,1,0,0
+604,The Dwarves,2016,Role-Playing,THQ Nordic,0.03,0.0,0.0,0.01,0.03,THQ Nordic,0,11,2,0,0,0,0,0
+605,Dynasty Warriors: Eiketsuden,2016,Strategy,Koei Tecmo,0.0,0.0,0.03,0.0,0.03,Tecmo Koei,0,28,3,0,0,1,0,0
+606,Winning Post 8 2016,2016,Simulation,Koei Tecmo,0.0,0.0,0.03,0.0,0.03,Tecmo Koei,0,19,4,1,0,0,0,1
+607,Dragon's Dogma Online: Season 2,2016,Action,Capcom,0.0,0.0,0.03,0.0,0.03,Capcom,0,31,5,1,0,1,0,1
+608,Coven and Labyrinth of Refrain,2017,Action,Nippon Ichi Software,0.01,0.0,0.01,0.0,0.03,Nippon Ichi Software,0,30,5,0,0,0,0,0
+609,Super Dungeon Bros,2016,Action,Wired Productions,0.02,0.0,0.0,0.01,0.03,Wired Productions,0,18,3,0,0,0,0,0
+610,Blade Arcus from Shining EX,2015,Fighting,Sega,0.0,0.0,0.03,0.0,0.03,Sega,0,27,5,0,0,0,0,0
+611,Troll and I,2017,Action,Maximum Games,0.02,0.0,0.0,0.01,0.03,Maximum Games,0,11,3,0,0,0,0,0
+612,The Pillars of the Earth,2017,Adventure,Kalypso Media,0.02,0.0,0.0,0.01,0.03,Kalypso Media,0,24,5,0,0,0,0,0
+613,The Lost Child,2017,Action,Kadokawa Games,0.01,0.0,0.01,0.0,0.03,Kadokawa Games,0,14,3,0,0,0,0,0
+614,Romance of the Three Kingdoms 13 with Power-Up Kit,2017,Misc,Koei Tecmo,0.0,0.0,0.03,0.0,0.03,Tecmo Koei,0,50,9,1,0,1,0,1
+615,Koihime Enbu,2016,Fighting,Yeti,0.0,0.0,0.03,0.0,0.03,Yeti,0,12,2,0,0,0,0,0
+616,Road Rage,2017,Racing,Maximum Games,0.02,0.0,0.0,0.01,0.03,Maximum Games,0,9,2,0,0,0,0,0
+617,Winning Post 8 2017,2017,Misc,Koei Tecmo,0.0,0.0,0.03,0.0,0.03,Tecmo Koei,0,19,4,1,0,0,0,1
+618,Dino Dini's Kick Off Revival,2016,Sports,Avanquest,0.0,0.02,0.0,0.0,0.03,Avanquest,0,28,5,0,0,0,0,0
+619,God Eater Off Shot:Shiou-hen Twin Pack & Animation Vol.5,2016,Misc,Bandai Namco Entertainment,0.0,0.0,0.03,0.0,0.03,Namco Bandai Games,0,56,9,1,0,1,0,1
+620,Tumblestone,2016,Puzzle,Nighthawk Interactive,0.02,0.0,0.0,0.01,0.03,Nighthawk Interactive,0,11,1,0,0,0,0,0
+621,Blackguards 2,2017,Strategy,Kalypso Media,0.02,0.0,0.0,0.01,0.03,Kalypso Media,0,13,2,1,0,0,0,1
+622,Baja: Edge of Control HD,2017,Racing,THQ Nordic,0.02,0.0,0.0,0.01,0.03,THQ Nordic,0,24,5,0,0,1,1,0
+623,Crows: Burning Edge,2016,Action,Bandai Namco Entertainment,0.0,0.0,0.03,0.0,0.03,Namco Bandai Games,0,19,3,0,0,1,0,0
+624,Geometry Wars 3: Dimensions Evolved,2016,Action,Activision,0.02,0.0,0.0,0.01,0.03,Activision,0,35,5,1,0,1,0,1
+625,We Sing (2016),2016,Music,THQ Nordic,0.02,0.0,0.0,0.01,0.03,THQ Nordic,0,14,3,1,0,0,0,1
+626,Shin Hayarigami 2,2016,Adventure,Nippon Ichi Software,0.0,0.0,0.03,0.0,0.03,Nippon Ichi Software,0,17,3,1,0,0,0,1
+627,The Town of Light,2017,Adventure,Wired Productions,0.02,0.0,0.0,0.01,0.03,Wired Productions,0,17,4,0,0,0,0,0
+628,OlliOlli: Epic Combo Edition,2016,Platform,Badland Studio,0.02,0.0,0.0,0.01,0.03,Badland Studio,0,28,4,0,0,1,1,0
+629,Naruto Shippuden Ultimate Ninja Storm 4: Road to Boruto,2017,Fighting,Bandai Namco Entertainment,0.0,0.0,0.03,0.0,0.03,Namco Bandai Games,0,55,9,1,0,1,1,1
+631,Ao no Kanata no Four Rhythm,2017,Visual Novel,Sprite,0.0,0.0,0.03,0.0,0.03,Sprite,0,27,6,0,0,0,0,0
+632,Zero Escape: Zero Time Dilemma,2017,Adventure,Aksys Games,0.02,0.0,0.0,0.0,0.03,Aksys Games,0,30,5,0,0,1,0,0
+633,AereA,2017,Role-Playing,Soedesco,0.02,0.0,0.0,0.0,0.03,Soedesco,0,5,1,0,0,0,0,0
+634,Root Letter,2016,Visual Novel,PQube,0.0,0.0,0.03,0.0,0.03,PQube,0,11,2,0,0,0,0,0
+635,ClaDun Sengoku,2017,Action,NIS America,0.02,0.0,0.0,0.0,0.03,NIS America,0,14,2,0,0,0,0,0
+636,The Girl and the Robot,2017,Misc,Soedesco,0.02,0.0,0.0,0.0,0.03,Soedesco,0,22,5,0,0,0,0,0
+637,Omega Quintet,2014,Role-Playing,Compile Heart,0.0,0.0,0.02,0.0,0.03,Compile Heart,0,13,2,0,0,0,0,0
+638,Touhou Kobuto V: Burst Battle,2017,Shooter,NIS America,0.02,0.0,0.0,0.0,0.03,NIS America,0,29,5,0,1,1,0,1
+639,God Eater Off Shot: Soma Shikkuzaru-hen Twin Pack & Animation Vol.4,2016,Action,Bandai Namco Entertainment,0.0,0.0,0.02,0.0,0.02,Namco Bandai Games,0,67,11,1,0,1,0,1
+640,Rugby League Live 3,2015,Sports,Tru Blu Entertainment,0.0,0.02,0.0,0.0,0.02,Tru Blu Entertainment,0,19,4,1,0,0,0,1
+641,Omega Labyrinth Z,2017,Role-Playing,D3Publisher,0.0,0.0,0.02,0.0,0.02,D3Publisher,0,17,3,0,0,0,0,0
+642,Lost Sphear,2017,Role-Playing,Square Enix,0.0,0.0,0.02,0.0,0.02,Square Enix,0,11,2,0,0,0,0,0
+643,Superbeat: Xonic,2017,Music,PM Studios,0.02,0.0,0.0,0.0,0.02,PM Studios,0,16,2,0,0,1,0,0
+644,Republique,2016,Action-Adventure,GungHo,0.0,0.01,0.01,0.0,0.02,Gunho Online Entertainment,0,10,1,0,0,0,0,0
+645,Super Stardust Ultra VR,2016,Shooter,Sony Interactive Entertainment,0.0,0.02,0.0,0.0,0.02,Sony Interactive Entertainment,0,23,4,0,0,0,0,0
+646,Redout,2017,Racing,505 Games,0.02,0.0,0.0,0.0,0.02,505 Games,0,6,1,0,0,0,0,0
+647,Resident Evil: Value Pack,2016,Action-Adventure,Capcom,0.0,0.0,0.02,0.0,0.02,Capcom,0,25,4,0,0,1,0,0
+648,God Eater Off Shot: Tachibana Sakuya-hen Twin Pack & Animation Vol.7,2016,Action,Bandai Namco Entertainment,0.0,0.0,0.02,0.0,0.02,Namco Bandai Games,0,68,11,1,0,1,0,1
+649,PaRappa the Rapper Remastered,2017,Music,Sony Interactive Entertainment,0.0,0.0,0.02,0.0,0.02,Sony Interactive Entertainment,0,29,4,0,0,0,1,0
+650,Earth's Dawn,2016,Action,Rising Star Games,0.02,0.0,0.0,0.0,0.02,Rising Star Games,0,12,2,0,0,0,0,0
+651,Big Buck Hunter Arcade,2016,Shooter,GameMill Entertainment,0.02,0.0,0.0,0.0,0.02,GameMill Entertainment,0,22,4,0,0,0,0,0
+652,Dungeons 2,2016,Role-Playing,Kalypso Media,0.02,0.0,0.0,0.0,0.02,Kalypso Media,0,10,2,1,0,0,0,1
+653,Tricky Towers,2017,Puzzle,Soedesco,0.02,0.0,0.0,0.0,0.02,Soedesco,0,13,2,0,0,0,0,0
+654,No Heroes Allowed! VR,2017,Strategy,Sony Interactive Entertainment,0.0,0.0,0.02,0.0,0.02,Sony Interactive Entertainment,0,21,4,0,0,0,0,0
+655,ArmaGallant: Decks of Destiny,2017,Strategy,Maximum Games,0.02,0.0,0.0,0.0,0.02,Maximum Games,0,29,4,0,0,1,0,0
+656,Carmageddon: Max Damage,2016,Action,Stainless Games,0.02,0.0,0.0,0.0,0.02,Stainless Games,0,23,3,0,0,1,0,0
+657,Armello,2018,Strategy,League of Geeks,0.02,0.0,0.0,0.0,0.02,League of Geeks,0,7,1,0,0,0,0,0
+658,Shaq-Fu: A Legend Reborn,2018,Action,Wired Productions,0.02,0.0,0.0,0.0,0.02,Wired Productions,0,24,4,0,0,1,0,0
+659,Patapon Remastered,2017,Music,Sony Interactive Entertainment,0.0,0.0,0.02,0.0,0.02,Sony Interactive Entertainment,0,18,2,0,0,0,1,0
+660,Monster Hunter Frontier Z: Beginner's Package,2016,Action,Capcom,0.0,0.0,0.02,0.0,0.02,Capcom,0,45,6,0,0,1,0,0
+661,Professional Farmer 2016,2015,Action,Bandai Namco Entertainment,0.0,0.02,0.0,0.0,0.02,Namco Bandai Games,0,24,3,1,0,0,0,1
+662,Natsuiro High School: Seishun Hakusho,2015,Action,D3Publisher,0.0,0.0,0.02,0.0,0.02,D3Publisher,0,37,5,0,0,1,0,0
+663,The Inner World: The Last Wind Monk,2017,Puzzle,Kalypso Media,0.02,0.0,0.0,0.0,0.02,Kalypso Media,0,35,7,0,0,1,0,0
+664,SteamWorld Collection,2016,Misc,Rising Star Games,0.02,0.0,0.0,0.0,0.02,Rising Star Games,0,21,2,0,0,0,1,0
+665,Konoyo no Hate de Koi o Utau Shoujo: Yu-No,2017,Visual Novel,5pb,0.0,0.0,0.02,0.0,0.02,5pb,0,42,9,0,0,1,0,0
+666,God Eater Off Shot: Fujiki Kota-hen Twin Pack & Animation Vol.6,2016,Misc,Bandai Namco Entertainment,0.0,0.0,0.02,0.0,0.02,Namco Bandai Games,0,63,11,1,0,1,0,1
+667,Genkai Tokki: Castle Panzers,2017,Role-Playing,Compile Heart,0.0,0.0,0.02,0.0,0.02,Compile Heart,0,28,4,0,0,1,0,0
+668,Skullgirls: 2nd Encore,2016,Fighting,Arc System Works,0.0,0.0,0.02,0.0,0.02,Arc System Works,0,22,3,1,0,1,0,1
+669,This Is The Police,2017,Simulation,THQ Nordic,0.01,0.0,0.0,0.0,0.02,THQ Nordic,0,18,4,0,0,0,0,0
+670,Rabbids Invasion: The Interactive TV Show,2014,Misc,Ubisoft,0.0,0.01,0.0,0.0,0.02,Ubisoft,0,41,6,0,0,1,0,0
+671,FlatOut 4: Total Insanity,2017,Racing,Big Ben Interactive,0.01,0.0,0.0,0.0,0.02,Bigben Interactive,0,25,4,1,0,1,0,1
+672,Chaos;Child,2015,Visual Novel,PQube,0.0,0.0,0.02,0.0,0.02,PQube,0,11,1,0,0,0,0,0
+673,Touhou Shinhiroku: Urban Legend in Limbo,2016,Fighting,Mediascape,0.0,0.0,0.02,0.0,0.02,Mediascape,0,40,6,0,0,1,0,0
+674,Rogue Trooper: Redux,2017,Shooter,Rebellion,0.01,0.0,0.0,0.0,0.02,Rebellion,0,20,3,0,0,1,0,0
+675,Space Hulk: Deathwing,2015,Shooter,Focus Home Interactive,0.0,0.01,0.0,0.0,0.02,Focus Home Interactive,0,21,3,0,0,1,0,0
+676,Pharaonic,2017,Action,Soedesco,0.01,0.0,0.0,0.0,0.02,Soedesco,0,9,1,0,0,0,0,0
+677,White Day,2017,Action,PQube,0.0,0.01,0.01,0.0,0.02,PQube,0,9,2,0,0,0,0,0
+678,Torment: Tides of Numenera,2017,Role-Playing,Techland,0.01,0.0,0.0,0.0,0.01,Techland,0,26,4,0,0,1,0,0
+679,Let It Die,2017,Action,GungHo,0.0,0.01,0.01,0.0,0.01,GungHo,0,10,3,0,0,0,0,0
+680,Summer Lesson: Miyamoto Hikari Collection,2017,Adventure,Bandai Namco Entertainment,0.0,0.0,0.01,0.0,0.01,Namco Bandai Games,0,41,5,0,0,1,1,0
+681,Raven's Cry,2015,Role-Playing,TopWare Interactive,0.0,0.01,0.0,0.0,0.01,TopWare Interactive,0,11,2,0,0,0,0,0
+682,New Game! The Challenge Stage!,2017,Adventure,5pb,0.0,0.0,0.01,0.0,0.01,5pb,0,30,5,0,0,0,0,0
+683,Hakoniwa Company Works,2017,Strategy,Nippon Ichi Software,0.0,0.0,0.01,0.0,0.01,Nippon Ichi Software,0,22,3,0,0,0,0,0
+684,DJ Max Respect,2017,Misc,Arc System Works,0.0,0.0,0.01,0.0,0.01,Arc System Works,0,14,3,0,0,0,0,0
+685,Battle Worlds: Kronos,2016,Strategy,THQ Nordic,0.01,0.0,0.0,0.0,0.01,Nordic Games,0,21,3,0,0,1,0,0
+686,Dragon's Dogma Online: Season 3,2017,Role-Playing,Capcom,0.0,0.0,0.01,0.0,0.01,Capcom,0,31,5,1,0,1,0,1
+687,Occultic;Nine,2017,Adventure,5pb,0.0,0.0,0.01,0.0,0.01,5pb,0,13,1,0,0,0,0,0
+688,Kono Subarashii Sekai ni Shukufuku o! Kono Yokubukai Game ni Shinpan o!,2017,Adventure,5pb,0.0,0.0,0.01,0.0,0.01,5pb,0,71,12,0,0,0,0,0
+689,Battle Garegga Rev.2016,2016,Strategy,M2,0.0,0.0,0.01,0.0,0.01,M2,0,23,3,1,0,0,0,1
+690,Yahari Game Demo Ore no Seishun Love-Kome wa Machigatteiru. & Zoku: Oatome Set,2017,Adventure,5pb,0.0,0.0,0.01,0.0,0.01,5pb,0,78,13,0,0,1,0,0
+691,Farming 2017 - The Simulation,2016,Simulation,UIG Entertainment,0.0,0.01,0.0,0.0,0.01,UIG Entertainment,0,29,5,1,0,1,0,1
+692,Re:Zero - Kara Hajimeru Isekai Seikatsu - Death or Kiss,2017,Adventure,5pb,0.0,0.0,0.01,0.0,0.01,5pb,0,55,10,0,0,1,0,0
+693,Zombie Vikings,2016,Action,Rising Star Games,0.0,0.01,0.0,0.0,0.01,Rising Star Games,0,14,2,0,0,0,0,0
+694,ATV Renegades,2017,Racing,Nighthawk Interactive,0.01,0.0,0.0,0.0,0.01,Nighthawk Interactive,0,13,2,0,0,0,0,0
+695,Ziggurat,2016,Shooter,Soedesco,0.0,0.01,0.0,0.0,0.01,Soedesco,0,8,1,0,0,0,0,0
+696,Chaos;Child: Love Chu Chu!!,2017,Visual Novel,5pb,0.0,0.0,0.01,0.0,0.01,5pb,0,27,4,0,0,1,0,0
+697,Moto Racer 4,2016,Racing,PQube,0.01,0.0,0.0,0.0,0.01,PQube,0,12,3,1,0,0,0,1
+698,LocoRoco Remastered,2017,Platform,Sony Interactive Entertainment,0.0,0.0,0.01,0.0,0.01,Sony Interactive Entertainment,0,19,2,0,0,0,1,0
+699,Lock's Quest,2017,Strategy,THQ Nordic,0.01,0.0,0.0,0.0,0.01,THQ Nordic,0,12,2,0,0,0,0,0
+700,Gal Gun: Double Peace,2015,Action,PQube,0.0,0.0,0.01,0.0,0.01,PQube,0,21,4,0,0,1,0,0
+701,Woodcutter Simulator 2016,2015,Action,Bandai Namco Entertainment,0.0,0.01,0.0,0.0,0.01,Namco Bandai Games,0,25,3,1,0,0,0,1
+702,Akiba's Trip 2+A,2017,Adventure,Acquire,0.0,0.0,0.01,0.0,0.01,Acquire,0,16,3,1,0,0,0,1
+703,Date-A-Live Twin Edition: Rio Reincarnation,2017,Adventure,Compile Heart,0.0,0.0,0.01,0.0,0.01,Compile Heart,0,43,5,0,0,1,1,0
+704,Valhalla Hills,2017,Strategy,Kalypso Media,0.01,0.0,0.0,0.0,0.01,Kalypso Media,0,14,2,0,0,0,0,0
+705,Deception IV: Blood Ties,2015,Action,Koei Tecmo,0.0,0.0,0.01,0.0,0.01,Tecmo Koei,0,24,4,0,1,1,0,1
+706,One Piece: Unlimited World Red,2017,Action,Bandai Namco Entertainment,0.0,0.0,0.01,0.0,0.01,Namco Bandai Games,0,30,5,0,0,1,0,0
+707,Hyper Light Drifter,2017,Role-Playing,Active Gaming Media,0.0,0.0,0.01,0.0,0.01,Active Gaming Media,0,19,3,0,0,0,0,0
+708,Teslagrad,2014,Platform,Rain Games,0.0,0.01,0.0,0.0,0.01,Rain Games,0,9,1,0,0,0,0,0
+709,Darius Burst: Chronicle Saviours,2017,Action,Kadokawa Games,0.0,0.0,0.01,0.0,0.01,Kadokawa Games,0,32,4,0,0,1,0,0
+710,The Escapists: The Walking Dead,2016,Action,Team17 Digital Ltd,0.0,0.0,0.0,0.0,0.01,Team17 Software,0,31,5,0,0,1,0,0
+711,Super Meat Boy,2016,Platform,Team Meat,0.0,0.0,0.0,0.0,0.01,Team Meat,0,14,3,0,0,0,0,0
+712,Blood Bowl 2,2015,Sports,Focus Home Interactive,0.0,0.0,0.0,0.0,0.0,Focus Home Interactive,0,12,3,1,0,0,0,1
+713,The Witness,2016,Misc,"Thekla, Inc.",0.0,0.0,0.0,0.0,0.0,"Thekla, Inc.",0,11,2,0,0,0,0,0
+714,Quantic Dream Collection,2015,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Computer Entertainment,0,24,3,0,0,0,1,0
+715,Iwaihime: Matsuri,2017,Adventure,Nippon Ichi Software,0.0,0.0,0.0,0.0,0.0,Nippon Ichi Software,0,17,2,0,0,1,0,0
+716,RepKiss,2017,Adventure,Entergram,0.0,0.0,0.0,0.0,0.0,Entergram,0,7,1,0,0,0,0,0
+717,War Thunder,2017,Action,DMM Games,0.0,0.0,0.0,0.0,0.0,DMM Games,0,11,2,0,0,0,0,0
+718,Tsuihou Senkyo,2017,Adventure,Nippon Ichi Software,0.0,0.0,0.0,0.0,0.0,Nippon Ichi Software,0,14,2,0,0,0,0,0
+719,Hustle Kings VR,2016,Sports,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,15,3,0,0,0,0,0
+720,Toki Tori 2+,2016,Puzzle,Two Tribes,0.0,0.0,0.0,0.0,0.0,Two Tribes,0,12,3,1,0,0,0,1
+721,Deception IV: The Nightmare Princess,2015,Action,Koei Tecmo,0.0,0.0,0.0,0.0,0.0,Tecmo Koei,0,36,5,0,1,1,0,1
+722,Kingdom Hearts HD I.5 + II.5 ReMIX,2017,Action,Square Enix,0.0,0.0,0.0,0.0,0.0,Square Enix,0,34,7,1,1,0,1,1
+723,Fushigi no Chronicle: Furikaerimasen Katsu Madewa,2015,Action,Spike Chunsoft,0.0,0.0,0.0,0.0,0.0,Spike Chunsoft,0,49,6,0,0,1,0,0
+725,Agatha Christie: The ABC Murders,2016,Adventure,Microids,0.0,0.0,0.0,0.0,0.0,Microids,0,32,5,0,0,1,0,0
+726,Ancients of Ooga - The Forgotten Chapters,2016,Platform,Koch Media,0.0,0.0,0.0,0.0,0.0,Koch Media,0,41,7,0,0,1,0,0
+730,Blacklight: Retribution,2013,Misc,Perfect World Entertainment,0.0,0.0,0.0,0.0,0.0,Perfect World Entertainment,0,23,2,0,0,1,0,0
+731,Bladestorm: The Hundred Years' War,2015,Action,BioWare,0.0,0.0,0.0,0.0,0.0,BioWare,0,34,5,0,0,1,0,0
+732,Brothers in Arms: Furious 4,2019,Shooter,Ubisoft,0.0,0.0,0.0,0.0,0.0,Ubisoft,0,27,5,1,0,1,0,1
+736,DC Universe Online,2013,MMO,Sony Online Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Online Entertainment,0,18,3,0,0,0,0,0
+740,Industry Giant II,2017,Strategy,UIG Entertainment,0.0,0.0,0.0,0.0,0.0,UIG Entertainment,0,17,3,0,1,0,0,1
+742,Kingdom Under Fire II,2014,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,21,4,0,1,0,0,1
+746,Mount & Blade: Warband,2016,Role-Playing,Taleworlds,0.0,0.0,0.0,0.0,0.0,Taleworlds,0,22,4,0,0,1,0,0
+750,Psychonauts,2017,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,11,1,0,0,0,0,0
+751,Resident Evil 5,2016,Action,Capcom,0.0,0.0,0.0,0.0,0.0,Capcom,0,15,3,1,0,0,0,1
+755,The Amazing Spider-Man 2,2014,Misc,Activision,0.0,0.0,0.0,0.0,0.0,Activision,0,24,4,1,0,1,0,1
+758,Ether One,2015,Adventure,Soedesco,0.0,0.0,0.0,0.0,0.0,Soedesco,0,9,2,0,0,0,0,0
+759,Uncharted 2: Among Thieves,2016,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,26,4,1,0,1,0,1
+760,Uncharted 3: Drake's Deception,2016,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,30,4,1,0,1,0,1
+762,Uncharted: Drake's Fortune,2016,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,26,3,0,0,1,0,0
+764,Awesomenauts,2014,Misc,DTP Entertainment,0.0,0.0,0.0,0.0,0.0,DTP Entertainment,0,12,1,0,0,0,0,0
+774,Broken Age,2015,Adventure,THQ Nordic,0.0,0.0,0.0,0.0,0.0,Nordic Games,0,10,2,0,0,0,0,0
+777,Slender: The Arrival,2015,Adventure,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,20,3,0,0,1,0,0
+778,deep down (Working Title),2020,Misc,Capcom,0.0,0.0,0.0,0.0,0.0,Capcom,0,25,4,0,0,0,0,0
+781,Human Element,2015,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,13,2,0,0,0,0,0
+782,Whore of the Orient,2020,Misc,Warner Bros. Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Warner Bros. Interactive Entertainment,0,19,4,0,0,0,0,0
+783,Cyberpunk 2077,2018,Action-Adventure,CD Projekt Red Studio,0.0,0.0,0.0,0.0,0.0,CD Projekt Red Studio,0,14,2,1,0,0,0,1
+784,Final Fantasy (PS4),2020,Misc,Square Enix,0.0,0.0,0.0,0.0,0.0,Square Enix,0,19,3,1,0,0,0,1
+788,Contrast,2013,Misc,Compulsion Games,0.0,0.0,0.0,0.0,0.0,Compulsion Games,0,8,1,0,0,0,0,0
+790,Carmageddon: Reincarnation,2015,Misc,Stainless Games,0.0,0.0,0.0,0.0,0.0,Stainless Games,0,26,2,0,0,1,0,0
+791,Rocketbirds 2: Evolution,2020,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,24,3,1,0,1,0,1
+792,Primal Carnage: Genesis,2020,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,23,3,0,0,1,0,0
+803,Kingdom Hearts III,2019,Role-Playing,Square Enix,0.0,0.0,0.0,0.0,0.0,Square Enix,0,18,3,0,1,0,0,1
+809,Yaiba: Ninja Gaiden Z,2014,Misc,Koei Tecmo,0.0,0.0,0.0,0.0,0.0,Tecmo Koei,0,21,4,0,0,1,0,0
+816,Pinball Arcade,2013,Misc,FarSight Studios,0.0,0.0,0.0,0.0,0.0,FarSight Studios,0,14,2,0,0,0,0,0
+817,Toukiden: The Age of Demons,2014,Action,Koei Tecmo,0.0,0.0,0.0,0.0,0.0,Tecmo Koei,0,27,5,0,0,1,0,0
+818,Reus,2016,Strategy,Soedesco,0.0,0.0,0.0,0.0,0.0,Soedesco,0,4,1,0,0,0,0,0
+819,Strider (2014),2014,Platform,Capcom,0.0,0.0,0.0,0.0,0.0,Capcom,0,14,2,1,0,0,0,1
+821,EverQuest Next,2019,MMO,Sony Online Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Online Entertainment,0,14,2,0,0,0,0,0
+834,Velocity 2X,2014,Action,Futurlab 1,0.0,0.0,0.0,0.0,0.0,Futurlab 1,0,11,2,1,0,0,0,1
+835,Helldivers,2015,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Computer Entertainment,0,10,1,0,0,0,0,0
+841,WonderFlick,2014,Misc,Level 5,0.0,0.0,0.0,0.0,0.0,Level 5,0,11,1,0,0,0,0,0
+842,Monochroma,2014,Misc,Nowhere Studios,0.0,0.0,0.0,0.0,0.0,Nowhere Studios,0,10,1,0,0,0,0,0
+847,Lily Bergamo,2014,Misc,GungHo,0.0,0.0,0.0,0.0,0.0,GungHo,0,12,2,0,0,0,0,0
+857,Get Even,2015,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,8,2,0,0,0,0,0
+865,TowerFall,2014,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,9,1,0,0,0,0,0
+871,SOMA (2015),2015,Misc,Frictional Games,0.0,0.0,0.0,0.0,0.0,Frictional Games,0,11,2,1,0,0,0,1
+872,Cult County,2015,Misc,Renegade Kid,0.0,0.0,0.0,0.0,0.0,Renegade Kid,0,11,2,0,0,0,0,0
+874,R.B.I. Baseball 14,2014,Misc,MLB.com,0.0,0.0,0.0,0.0,0.0,MLB.com,0,18,3,1,0,0,0,1
+877,Blue Estate,2014,Misc,Focus Home Interactive,0.0,0.0,0.0,0.0,0.0,Focus Home Interactive,0,11,2,0,0,0,0,0
+891,Pure Pool,2014,Misc,Triniti Interactive,0.0,0.0,0.0,0.0,0.0,Triniti Interactive,0,9,2,0,0,0,0,0
+892,Without Memory,2016,Misc,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,14,2,0,0,0,0,0
+896,Bombshell,2014,Misc,3D Realms,0.0,0.0,0.0,0.0,0.0,3D Realms,0,9,1,0,0,0,0,0
+898,The Forest,2015,Action,Endnight Games Ltd,0.0,0.0,0.0,0.0,0.0,Endnight Games Ltd,0,10,2,0,0,0,0,0
+904,Falling Skies: The Game,2015,Role-Playing,Little Orbit,0.0,0.0,0.0,0.0,0.0,Little Orbit,0,23,4,0,0,1,0,0
+908,EA Sports PGA Tour,2015,Sports,EA Sports,0.0,0.0,0.0,0.0,0.0,EA Sports,0,18,4,0,0,0,0,0
+909,Dead Island 2,2017,Action,Deep Silver,0.0,0.0,0.0,0.0,0.0,Deep Silver,0,13,3,1,0,0,0,1
+916,Tetris Ultimate,2014,Puzzle,Ubisoft,0.0,0.0,0.0,0.0,0.0,Ubisoft,0,15,2,0,0,0,1,0
+917,Afro Samurai 2,2015,Action,Versus Evil,0.0,0.0,0.0,0.0,0.0,Versus Evil,0,14,3,1,0,0,0,1
+918,The Legend of Korra (2014),2014,Action,Activision,0.0,0.0,0.0,0.0,0.0,Activision,0,26,5,1,0,0,0,1
+919,The Vanishing of Ethan Carter,2015,Adventure,The Astronauts,0.0,0.0,0.0,0.0,0.0,The Astronauts,0,29,5,0,0,0,0,0
+920,Godzilla (2014),2014,Action,Bandai Namco Entertainment,0.0,0.0,0.0,0.0,0.0,Namco Bandai Games,0,15,2,1,0,0,0,1
+921,Gran Turismo 7,2020,Racing,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Computer Entertainment,0,14,3,1,0,0,0,1
+933,Wild,2019,Adventure,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,4,1,0,0,0,0,0
+943,Tadeo Jones y el manuscrito perdido,2014,Adventure,Deep Silver,0.0,0.0,0.0,0.0,0.0,Deep Silver,0,35,6,0,0,0,0,0
+945,OlliOlli 2: Welcome to Olliwood,2016,Sports,PQube,0.0,0.0,0.0,0.0,0.0,PQube,0,31,5,1,0,1,0,1
+946,Pathologic,2015,Adventure,Ice-pick Lodge,0.0,0.0,0.0,0.0,0.0,Ice-pick Lodge,0,10,1,0,0,0,0,0
+948,Rebel Galaxy,2015,Role-Playing,Double Damage Games,0.0,0.0,0.0,0.0,0.0,Double Damage Games,0,12,2,0,0,0,0,0
+952,Assassin's Creed: Victory,2015,Action,Ubisoft,0.0,0.0,0.0,0.0,0.0,Ubisoft,0,25,3,0,0,1,0,0
+953,Silent Hills,2020,Action,Konami Digital Entertainment,0.0,0.0,0.0,0.0,0.0,Konami Digital Entertainment,0,12,2,0,0,0,0,0
+973,Overlord: Fellowship of Evil,2015,Action,Codemasters,0.0,0.0,0.0,0.0,0.0,Codemasters,0,28,4,0,0,1,0,0
+974,R.B.I. Baseball 15,2015,Sports,MLB.com,0.0,0.0,0.0,0.0,0.0,MLB.com,0,18,3,1,0,0,0,1
+976,Wander,2015,Role-Playing,Wander MMO,0.0,0.0,0.0,0.0,0.0,Wander MMO,0,6,1,0,0,0,0,0
+981,Final Fantasy VII Remake,2019,Role-Playing,Square Enix,0.0,0.0,0.0,0.0,0.0,Square Enix,0,24,4,0,1,0,0,1
+982,Ikenie to Yuki no Setsuna,2016,Role-Playing,Square Enix,0.0,0.0,0.0,0.0,0.0,Square Enix,0,25,5,0,0,0,0,0
+983,Atelier Sophie,2020,Role-Playing,Gust,0.0,0.0,0.0,0.0,0.0,Gust,0,14,2,0,0,0,0,0
+984,Dengeki Bunko: Fighting Climax Ignition,2015,Action,Sega,0.0,0.0,0.0,0.0,0.0,Sega,0,39,5,0,0,1,0,0
+985,World Soccer Winning Eleven 2015,2015,Action,Konami Digital Entertainment,0.0,0.0,0.0,0.0,0.0,Konami Digital Entertainment,0,32,5,1,0,0,0,1
+987,Cross Reverie,2017,Role-Playing,Sinxsoft,0.0,0.0,0.0,0.0,0.0,Sinxsoft,0,13,2,0,0,0,0,0
+988,Airship Q,2019,Platform,Cygames,0.0,0.0,0.0,0.0,0.0,Cygames,0,9,2,0,0,0,0,0
+989,Killing Bites,2016,Action,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,13,2,0,0,0,0,0
+991,Tiny Troopers Joint Ops,2014,Action,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,23,4,0,0,0,0,0
+992,The London Heist,2016,Shooter,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Computer Entertainment,0,16,3,0,0,0,0,0
+993,Risen 3 Enhanced Edition,2015,Role-Playing,Deep Silver,0.0,0.0,0.0,0.0,0.0,Deep Silver,0,24,4,1,0,0,1,1
+994,Air Conflicts: Pacific Carriers,2015,Simulation,Kalypso Media,0.0,0.0,0.0,0.0,0.0,Kalypso Media,0,31,4,0,0,1,0,0
+995,God Wars: Beyond Time,2016,Role-Playing,Kadokawa Games,0.0,0.0,0.0,0.0,0.0,Kadokawa Games,0,21,4,0,0,1,0,0
+996,Hasbro Family Fun Pack,2015,Misc,Ubisoft,0.0,0.0,0.0,0.0,0.0,Ubisoft,0,22,4,0,0,0,0,0
+997,Professional Lumberjack 2016,2015,Simulation,Bandai Namco Entertainment,0.0,0.0,0.0,0.0,0.0,Namco Bandai Games,0,28,3,1,0,0,0,1
+998,Alekhine's Gun,2016,Action,Maximum Games,0.0,0.0,0.0,0.0,0.0,Maximum Games,0,14,2,0,0,0,0,0
+999,Kung Fu Panda: Showdown of Legendary Legends,2015,Action,Little Orbit,0.0,0.0,0.0,0.0,0.0,Little Orbit,0,44,7,0,0,1,0,0
+1004,Bloodborne: Complete Edition,2015,Role-Playing,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Computer Entertainment,0,28,3,0,0,1,1,0
+1008,World to the West,2017,Action-Adventure,Soedesco,0.0,0.0,0.0,0.0,0.0,Soedesco,0,17,4,0,0,0,0,0
+1013,Days Gone,2019,Action-Adventure,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,9,2,0,0,0,0,0
+1014,Berserk Musou,2016,Action,Koei Tecmo,0.0,0.0,0.0,0.0,0.0,Tecmo Koei,0,13,2,0,0,0,0,0
+1015,Ginger: Beyond the Crystal,2016,Platform,PQube,0.0,0.0,0.0,0.0,0.0,PQube,0,26,4,0,0,1,0,0
+1016,The Last of Us: Part II,2019,Action,Sony Interactive Entertainment,0.0,0.0,0.0,0.0,0.0,Sony Interactive Entertainment,0,23,6,0,1,1,0,1
+1017,Don Bradman Cricket 17,2016,Sports,Tru Blu Entertainment,0.0,0.0,0.0,0.0,0.0,Tru Blu Entertainment,0,22,4,1,0,0,0,1
+1018,Ace Combat 7: Skies Unknown,2019,Shooter,Bandai Namco Entertainment,0.0,0.0,0.0,0.0,0.0,Bandai Namco Games,0,27,5,1,0,1,0,1
+1020,Metro Exodus,2019,Shooter,Deep Silver,0.0,0.0,0.0,0.0,0.0,Deep Silver,0,12,2,0,0,0,0,0
+1021,Anthem,2019,Role-Playing,Electronic Arts,0.0,0.0,0.0,0.0,0.0,Electronic Arts,0,6,1,0,0,0,0,0
+1022,Moons Of Madness,2017,Role-Playing,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,16,3,0,0,0,0,0
+1023,Iron Harvest,2018,Strategy,Unknown,0.0,0.0,0.0,0.0,0.0,Unknown,0,12,2,0,0,0,0,0
+1024,Biomutant,2018,Action,THQ Nordic,0.0,0.0,0.0,0.0,0.0,THQ Nordic,0,9,1,0,0,0,0,0
+1026,de Blob,2017,Platform,THQ Nordic,0.0,0.0,0.0,0.0,0.0,THQ Nordic,0,7,2,0,0,0,0,0
+1027,Chaos on Deponia,2017,Adventure,Daedalic Entertainment,0.0,0.0,0.0,0.0,0.0,Daedalic Entertainment,0,16,3,0,0,0,0,0
+1028,Code Vein,2018,Action,Bandai Namco Entertainment,0.0,0.0,0.0,0.0,0.0,Bandai Namco Entertainment,0,9,2,0,0,0,0,0
+1030,Radial G Racing Revolved,2017,Racing,Tammeka Games,0.0,0.0,0.0,0.0,0.0,Tammeka Games,0,24,4,0,0,0,0,0

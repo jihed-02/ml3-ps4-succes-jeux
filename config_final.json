@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "threshold_success_millions": 0.5,
+  "decision_threshold": 0.4,
+  "model": "Gradient Boosting",
+  "final_prep": {
+    "publisher_col": "Publisher_raw",
+    "name_feats": true,
+    "catalogue": false
+  },
+  "params": {
+    "clf__learning_rate": 0.10113389297817887,
+    "clf__max_depth": 1,
+    "clf__min_samples_leaf": 7,
+    "clf__n_estimators": 323,
+    "clf__subsample": 0.9795542149013333
+  },
+  "features": [
+    "Game",
+    "Genre",
+    "Publisher",
+    "Publisher_raw",
+    "Year",
+    "name_len",
+    "n_words",
+    "has_digit",
+    "has_roman",
+    "has_subtitle",
+    "has_edition_kw",
+    "is_sequel_like"
+  ]
+}
